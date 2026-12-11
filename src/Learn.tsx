@@ -195,7 +195,7 @@ function Learn() {
             <figure className="globe-wrap reveal">
               <LearnGlobe />
               <figcaption className="globe-caption">
-                Places that reshaped how we pay attention—across the Americas, Europe, Africa, Asia and Oceania.
+                Places that reshaped how we pay attention.
               </figcaption>
             </figure>
           </div>
