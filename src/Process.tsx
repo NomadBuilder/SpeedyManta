@@ -421,7 +421,7 @@ function Process() {
           <a href="/process/" aria-current="page">
             Process
           </a>
-          <a href="/learn/">How we learn</a>
+          <a href="/learn/">Learn</a>
           <a className="nav__cta" href={CALL_HREF}>
             Book<span className="nav__cta-more"> a call</span>
           </a>
