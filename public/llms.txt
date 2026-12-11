@@ -17,6 +17,10 @@ Process (detail): https://speedymanta.com/process/
 
 Seven project stages: Due Diligence → Functional Specs → Wireframes → Mockups → Build → QA → Support.
 
+How we learn: https://speedymanta.com/learn/
+
+Lived experience beyond AI-first agencies: about fifty books a year, travel across 59 countries, marketing/tech events and panels, inspiration from people met on the road.
+
 ## Who
 
 - Kiera Dube — UX designer and researcher; co-founder.
@@ -34,6 +38,7 @@ They work remotely worldwide and reply personally from requests@speedymanta.com.
 
 - https://speedymanta.com/ — main studio site (indexable)
 - https://speedymanta.com/process/ — how the studio runs projects (indexable)
+- https://speedymanta.com/learn/ — how the studio stays sharp (indexable)
 - https://speedymanta.com/sitemap.xml
 - https://speedymanta.com/robots.txt
 
