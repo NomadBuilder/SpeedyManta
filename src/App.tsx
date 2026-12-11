@@ -104,6 +104,8 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
         <nav className="nav__links" aria-label="Primary">
           <a href="#services">Services</a>
           <a href="/process/">Process</a>
+          <a href="#studio">Studio</a>
+          <a href="#faq">FAQ</a>
           {B && <a href="#shelf">Books</a>}
           <a className="nav__cta" href={`mailto:${EMAIL}`}>
             Start<span className="nav__cta-more"> a project</span>
@@ -311,7 +313,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
               ))}
             </ul>
 
-            {B && <Faq />}
+            <Faq />
           </div>
         </section>
 
@@ -339,6 +341,9 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
         <div className="wrap foot__inner">
           <p className="foot__name">Speedy Manta</p>
           <div className="foot__meta">
+            <a href="#services">Services</a>
+            <a href="/process/">Process</a>
+            <a href="#faq">FAQ</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <a href="https://speedymanta.com">speedymanta.com</a>
             <p>&copy; {new Date().getFullYear()} Speedy Manta</p>
