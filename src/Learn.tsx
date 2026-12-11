@@ -82,7 +82,7 @@ function Learn() {
             <h1 id="lhero-title">
               Lived experience.
               <br />
-              <em>Not generated polish.</em>
+              <em>Not empty AI generation.</em>
             </h1>
             <p className="lhero__lede">
               Plenty of agencies can spin up a site with AI. We bring something harder to copy: years on the road,
