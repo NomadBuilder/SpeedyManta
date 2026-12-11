@@ -1,9 +1,7 @@
-import { useMemo, useState } from 'react'
 import './App.css'
 import './learn.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
 import { LearnGlobe } from './LearnGlobe'
-import { countries, regionCounts, regions, type Country, type Region } from './learnCountries'
 
 const EMAIL = 'requests@speedymanta.com'
 
@@ -69,19 +67,6 @@ const events = [
 function Learn() {
   useReveal()
   useDescent('a', 160)
-  const [region, setRegion] = useState<Region | 'All'>('All')
-  const [active, setActive] = useState<string | null>(null)
-
-  const grouped = useMemo(() => {
-    const map = Object.fromEntries(regions.map((r) => [r, [] as Country[]])) as Record<
-      Region,
-      Country[]
-    >
-    for (const c of countries) map[c.region].push(c)
-    return map
-  }, [])
-
-  const shownRegions = region === 'All' ? regions : [region]
 
   return (
     <div className="site site--learn">
@@ -194,82 +179,19 @@ function Learn() {
             <Band m={600} label="Twilight zone" note="The map is part of the practice." />
             <div className="head reveal">
               <p className="kicker">We travel</p>
-              <h2 id="world-title">Fifty-nine countries. One continuous education.</h2>
+              <h2 id="world-title">The road is part of the curriculum.</h2>
               <p>
-                The globe below is not a trophy case. It is a record of places that changed how we listen, design and
-                build—because the people there taught us something a slide deck never would.
+                Years of living and working across continents changed how we listen. Each place left a mark on how we
+                design and build—not as a checklist of stamps, but as quiet context we bring into the work.
               </p>
             </div>
 
-            <div className="world__layout">
-              <figure className="globe-wrap reveal">
-                <LearnGlobe
-                  active={active}
-                  region={region}
-                  onHover={setActive}
-                  onSelect={(c) => setActive(c.name)}
-                />
-                <figcaption className="globe-caption">
-                  {active ? active : 'Hover a point—or pick a country from the list.'}
-                </figcaption>
-              </figure>
-
-              <div className="world__aside reveal">
-                <div className="world__filters" role="group" aria-label="Filter by region">
-                  <button
-                    type="button"
-                    className={region === 'All' ? 'is-on' : ''}
-                    onClick={() => setRegion('All')}
-                  >
-                    All · {countries.length}
-                  </button>
-                  {regions.map((r) => (
-                    <button
-                      key={r}
-                      type="button"
-                      className={region === r ? 'is-on' : ''}
-                      onClick={() => setRegion(r)}
-                    >
-                      {r} · {regionCounts[r]}
-                    </button>
-                  ))}
-                </div>
-                <p className="world__active" aria-live="polite">
-                  {active ? (
-                    <>
-                      {active}{' '}
-                      <span>
-                        · {countries.find((c) => c.name === active)?.region}
-                      </span>
-                    </>
-                  ) : (
-                    <span>59 countries across five regions</span>
-                  )}
-                </p>
-                {shownRegions.map((r) => (
-                  <div className="region-block" key={r}>
-                    <h3>
-                      {r} ({regionCounts[r]})
-                    </h3>
-                    <ul>
-                      {grouped[r].map((c) => (
-                        <li key={c.name}>
-                          <button
-                            type="button"
-                            className={active === c.name ? 'is-active' : ''}
-                            onMouseEnter={() => setActive(c.name)}
-                            onFocus={() => setActive(c.name)}
-                            onClick={() => setActive(c.name)}
-                          >
-                            {c.name}
-                          </button>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-            </div>
+            <figure className="globe-wrap reveal">
+              <LearnGlobe />
+              <figcaption className="globe-caption">
+                Places that reshaped how we pay attention—across the Americas, Europe, Africa, Asia and Oceania.
+              </figcaption>
+            </figure>
           </div>
         </section>
 
