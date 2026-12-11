@@ -136,15 +136,28 @@ export function Shelf({ band }: { band: React.ReactNode }) {
           </div>
           <div className="shelf__text reveal">
             <p>
-              Each of us gets through around 50 books a year. It shows up in how we
+              Between us we get through about a hundred books a year. It shows up in how we
               ask questions, and in how long we are willing to stay with one.
             </p>
-            <a
-              className="link"
-              href={`mailto:${EMAIL}?subject=${encodeURIComponent('What are you reading?')}`}
-            >
-              Ask us what we are reading ↗
-            </a>
+            <p className="shelf__goodreads">
+              <a
+                className="link"
+                href="https://www.goodreads.com/user/show/14018739-aazir"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Aazir on Goodreads ↗
+              </a>
+              <span aria-hidden="true"> · </span>
+              <a
+                className="link"
+                href="https://www.goodreads.com/user/show/64133797-kie"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Kiera on Goodreads ↗
+              </a>
+            </p>
           </div>
         </div>
 

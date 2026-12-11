@@ -14,6 +14,7 @@ import {
   SupportLoop,
   WireframeDiagram,
 } from './ProcessDiagrams'
+import { SiteNav } from './SiteNav'
 
 const EMAIL = 'requests@speedymanta.com'
 
@@ -411,22 +412,7 @@ function Process() {
     <div className="site site--process">
       <OceanLayers />
 
-      <header className="nav">
-        <a className="nav__brand" href="/" aria-label="Speedy Manta, home">
-          <img src="/logo-mark-light.png" alt="" width={36} height={39} />
-          <span className="nav__name">Speedy Manta</span>
-        </a>
-        <nav className="nav__links" aria-label="Primary">
-          <a href="/#services">Services</a>
-          <a href="/process/" aria-current="page">
-            Process
-          </a>
-          <a href="/learn/">Learn</a>
-          <a className="nav__cta" href={CALL_HREF}>
-            Book<span className="nav__cta-more"> a call</span>
-          </a>
-        </nav>
-      </header>
+      <SiteNav page="process" />
 
       <main id="main">
         <section className="phero" id="top" aria-labelledby="phero-title">
@@ -578,10 +564,11 @@ function Process() {
         <div className="wrap foot__inner">
           <p className="foot__name">Speedy Manta</p>
           <div className="foot__meta">
+            <a href="/#services">Services</a>
             <a href="/process/">Process</a>
-            <a href="/learn/">How we learn</a>
+            <a href="/learn/">Learn</a>
+            <a href="/#faq">FAQ</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
-            <a href="/">speedymanta.com</a>
             <p>&copy; {new Date().getFullYear()} Speedy Manta</p>
           </div>
         </div>

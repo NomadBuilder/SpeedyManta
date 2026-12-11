@@ -2,6 +2,7 @@ import './App.css'
 import './learn.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
 import { LearnGlobe } from './LearnGlobe'
+import { SiteNav } from './SiteNav'
 
 const EMAIL = 'requests@speedymanta.com'
 
@@ -72,22 +73,7 @@ function Learn() {
     <div className="site site--learn">
       <OceanLayers />
 
-      <header className="nav">
-        <a className="nav__brand" href="/" aria-label="Speedy Manta, home">
-          <img src="/logo-mark-light.png" alt="" width={36} height={39} />
-          <span className="nav__name">Speedy Manta</span>
-        </a>
-        <nav className="nav__links" aria-label="Primary">
-          <a href="/#services">Services</a>
-          <a href="/process/">Process</a>
-          <a href="/learn/" aria-current="page">
-            Learn
-          </a>
-          <a className="nav__cta" href={CALL_HREF}>
-            Book<span className="nav__cta-more"> a call</span>
-          </a>
-        </nav>
-      </header>
+      <SiteNav page="learn" />
 
       <main id="main">
         <section className="lhero" id="top" aria-labelledby="lhero-title">
@@ -143,7 +129,7 @@ function Learn() {
             <Band m={80} label="Sunlight zone" note="Long inputs. Slow thinking." />
             <div className="head reveal">
               <p className="kicker">We read</p>
-              <h2 id="reading-title">About fifty books a year. On purpose.</h2>
+              <h2 id="reading-title">About a hundred books a year. On purpose.</h2>
               <p>
                 Not as a flex—as training. Deep reading keeps our attention long enough for hard problems, and keeps our
                 language sharp enough to explain them.
@@ -151,7 +137,7 @@ function Learn() {
             </div>
             <ul className="read__stats">
               <li className="reveal">
-                <strong>~50</strong>
+                <strong>~100</strong>
                 <span>books a year between us</span>
               </li>
               <li className="reveal" style={{ transitionDelay: '80ms' }}>
@@ -163,6 +149,26 @@ function Learn() {
                 <span>before speed—the same order we bring to projects</span>
               </li>
             </ul>
+            <p className="read__shelves reveal">
+              See what we are reading:{' '}
+              <a
+                className="link"
+                href="https://www.goodreads.com/user/show/14018739-aazir"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Aazir on Goodreads ↗
+              </a>
+              <span aria-hidden="true"> · </span>
+              <a
+                className="link"
+                href="https://www.goodreads.com/user/show/64133797-kie"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Kiera on Goodreads ↗
+              </a>
+            </p>
             <ul className="read__points">
               {reading.map((r, i) => (
                 <li className="reveal" key={r.title} style={{ transitionDelay: `${i * 80}ms` }}>
@@ -269,7 +275,8 @@ function Learn() {
           <div className="foot__meta">
             <a href="/#services">Services</a>
             <a href="/process/">Process</a>
-            <a href="/learn/">How we learn</a>
+            <a href="/learn/">Learn</a>
+            <a href="/#faq">FAQ</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <p>&copy; {new Date().getFullYear()} Speedy Manta</p>
           </div>

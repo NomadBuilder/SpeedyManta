@@ -135,6 +135,10 @@
   color: var(--foam-dim);
 }
 
+.shelf__goodreads {
+  margin: 0;
+}
+
 .spines {
   display: flex;
   align-items: flex-end;

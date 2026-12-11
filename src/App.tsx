@@ -1,6 +1,7 @@
 import './App.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
 import { Engagements, EnquiryForm, Faq, InTheWater, People, ServiceIncludes, Shelf } from './BSections'
+import { SiteNav } from './SiteNav'
 
 const EMAIL = 'requests@speedymanta.com'
 
@@ -96,23 +97,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
     <div className={B ? 'site site--b' : 'site'}>
       <OceanLayers />
 
-      <header className="nav">
-        <a className="nav__brand" href="#top" aria-label="Speedy Manta, back to top">
-          <img src="/logo-mark-light.png" alt="" width={36} height={39} />
-          <span className="nav__name">Speedy Manta</span>
-        </a>
-        <nav className="nav__links" aria-label="Primary">
-          <a href="#services">Services</a>
-          <a href="/process/">Process</a>
-          <a href="/learn/">Learn</a>
-          <a href="#studio">Studio</a>
-          <a href="#faq">FAQ</a>
-          {B && <a href="#shelf">Books</a>}
-          <a className="nav__cta" href={`mailto:${EMAIL}`}>
-            Start<span className="nav__cta-more"> a project</span>
-          </a>
-        </nav>
-      </header>
+      <SiteNav page="home" />
 
       <main id="main">
         <section className="hero" id="top" aria-labelledby="hero-title">
@@ -347,7 +332,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
             <a href="/learn/">Learn</a>
             <a href="#faq">FAQ</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
-            <a href="https://speedymanta.com">speedymanta.com</a>
             <p>&copy; {new Date().getFullYear()} Speedy Manta</p>
           </div>
         </div>

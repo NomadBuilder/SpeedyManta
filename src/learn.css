@@ -146,6 +146,17 @@
   line-height: 1.4;
 }
 
+.read__shelves {
+  margin: 0 0 clamp(2rem, 4vw, 2.8rem);
+  color: var(--foam-dim);
+  line-height: 1.55;
+  font-size: 1.05rem;
+}
+
+.read__shelves .link {
+  margin-left: 0.15rem;
+}
+
 .read__points {
   list-style: none;
   margin: 0;
