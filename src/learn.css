@@ -99,12 +99,31 @@
   object-position: center 40%;
 }
 
+.learn-shot--tall {
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 var(--gutter);
+}
+
+.learn-shot--tall img {
+  max-height: min(80vh, 48rem);
+  width: 100%;
+  border-radius: 4px;
+  object-position: center 30%;
+}
+
 .learn-shot figcaption {
   max-width: var(--max);
   margin: 0 auto;
   padding: 0.9rem var(--gutter) 0;
   font-size: 0.95rem;
   color: var(--foam-dim);
+}
+
+.learn-shot--tall figcaption {
+  padding-left: 0;
+  padding-right: 0;
 }
 
 .diff {
