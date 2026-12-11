@@ -215,12 +215,20 @@ function Learn() {
               </p>
             </div>
 
-            <figure className="globe-wrap reveal">
-              <LearnGlobe />
-              <figcaption className="globe-caption">
-                Places that reshaped how we pay attention.
-              </figcaption>
-            </figure>
+            <div className="world__layout reveal">
+              <figure className="globe-wrap">
+                <LearnGlobe />
+              </figure>
+              <aside className="world__aside">
+                <p className="world__aside-copy">
+                  Countless places that reshaped how we pay attention.
+                </p>
+                <p className="world__count">
+                  <strong>~60</strong>
+                  <span>Countries</span>
+                </p>
+              </aside>
+            </div>
           </div>
         </section>
 
