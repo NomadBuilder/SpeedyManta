@@ -229,6 +229,18 @@ function Learn() {
           </div>
         </section>
 
+        <figure className="learn-shot reveal">
+          <img
+            src="/photos/learn-penguins.jpg"
+            alt="African penguins on a bright beach with turquoise water and granite rocks."
+            width={1024}
+            height={576}
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>The kind of place that resets what you think is normal.</figcaption>
+        </figure>
+
         <section className="learn-sec" id="people" aria-labelledby="people-title">
           <div className="wrap">
             <Band m={1500} label="Midnight zone" note="Inspiration has a human face." />
@@ -249,6 +261,18 @@ function Learn() {
             </ul>
           </div>
         </section>
+
+        <figure className="learn-shot learn-shot--tall reveal">
+          <img
+            src="/photos/learn-cliff.jpg"
+            alt="One of us sitting on a rock ledge high above a blue coastal bay and green mountainside."
+            width={1514}
+            height={2018}
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>Quiet enough to notice what matters.</figcaption>
+        </figure>
 
         <section className="learn-sec" id="events" aria-labelledby="events-title">
           <div className="wrap">
