@@ -168,7 +168,6 @@ export function LearnGlobe() {
         <path className="globe__sphere" d={spherePath} />
         <circle cx={CX} cy={CY} r={R} fill="url(#globe-shade)" pointerEvents="none" />
       </svg>
-      <p className="globe-hint">Drag to turn the globe</p>
     </div>
   )
 }
