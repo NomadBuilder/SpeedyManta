@@ -311,16 +311,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
               ))}
             </ul>
 
-            <ul className="facts reveal">
-              <li>
-                <strong>55+</strong>
-                <span>countries visited</span>
-              </li>
-              <li>
-                <strong>5</strong>
-                <span>years on the road</span>
-              </li>
-            </ul>
             {B && <Faq />}
           </div>
         </section>

@@ -986,32 +986,6 @@ h2 {
   font-size: 1.05rem;
 }
 
-.facts {
-  list-style: none;
-  margin: 0;
-  padding: 1.8rem 0 0;
-  border-top: 1px solid var(--line-dark);
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-}
-
-.facts strong {
-  display: block;
-  font-size: clamp(2.6rem, 6vw, 5rem);
-  font-weight: 800;
-  font-variation-settings: 'wdth' 80;
-  letter-spacing: -0.04em;
-  line-height: 1;
-  color: var(--foam);
-}
-
-.facts span {
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  color: var(--foam-dim);
-}
-
 /* ---------- Contact: the bioluminescent deep ---------- */
 
 .contact {
