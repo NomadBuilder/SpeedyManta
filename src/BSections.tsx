@@ -87,7 +87,6 @@ export function Engagements() {
   return (
     <div className="engage">
       <div className="head reveal">
-        <p className="kicker">Ways to work together</p>
         <h3 className="engage__title">Start small, or go deep.</h3>
       </div>
       <ol className="engage__grid">
@@ -108,7 +107,6 @@ export function InTheWater() {
     <section className="water-life" id="water" aria-labelledby="water-title">
       <div className="wrap">
         <div className="head reveal">
-          <p className="kicker">Off the clock</p>
           <h2 id="water-title">The ocean is where we recharge and think.</h2>
         </div>
         <ul className="activities">
@@ -131,7 +129,6 @@ export function Shelf({ band }: { band: React.ReactNode }) {
         {band}
         <div className="shelf__head">
           <div className="reveal">
-            <p className="kicker">The shelf</p>
             <h2 id="shelf-title">We read a lot.</h2>
           </div>
           <div className="shelf__text reveal">
@@ -221,7 +218,6 @@ export function Faq() {
   return (
     <section className="faq" id="faq" aria-labelledby="faq-title">
       <div className="head reveal">
-        <p className="kicker">Good to know</p>
         <h2 id="faq-title" className="engage__title">
           Questions we get asked.
         </h2>
