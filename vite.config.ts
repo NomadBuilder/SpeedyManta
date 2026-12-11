@@ -11,6 +11,7 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html'),
         b: resolve(__dirname, 'b/index.html'),
         process: resolve(__dirname, 'process/index.html'),
+        learn: resolve(__dirname, 'learn/index.html'),
       },
     },
   },

@@ -20,4 +20,11 @@
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://speedymanta.com/process/" />
   </url>
+  <url>
+    <loc>https://speedymanta.com/learn/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speedymanta.com/learn/" />
+  </url>
 </urlset>

@@ -104,6 +104,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
         <nav className="nav__links" aria-label="Primary">
           <a href="#services">Services</a>
           <a href="/process/">Process</a>
+          <a href="/learn/">Learn</a>
           <a href="#studio">Studio</a>
           <a href="#faq">FAQ</a>
           {B && <a href="#shelf">Books</a>}
@@ -343,6 +344,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
           <div className="foot__meta">
             <a href="#services">Services</a>
             <a href="/process/">Process</a>
+            <a href="/learn/">Learn</a>
             <a href="#faq">FAQ</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <a href="https://speedymanta.com">speedymanta.com</a>

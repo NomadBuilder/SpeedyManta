@@ -421,6 +421,7 @@ function Process() {
           <a href="/process/" aria-current="page">
             Process
           </a>
+          <a href="/learn/">How we learn</a>
           <a className="nav__cta" href={CALL_HREF}>
             Book<span className="nav__cta-more"> a call</span>
           </a>
@@ -577,6 +578,8 @@ function Process() {
         <div className="wrap foot__inner">
           <p className="foot__name">Speedy Manta</p>
           <div className="foot__meta">
+            <a href="/process/">Process</a>
+            <a href="/learn/">How we learn</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <a href="/">speedymanta.com</a>
             <p>&copy; {new Date().getFullYear()} Speedy Manta</p>
