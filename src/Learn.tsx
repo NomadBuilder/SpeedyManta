@@ -77,7 +77,18 @@ function Learn() {
 
       <main id="main">
         <section className="lhero" id="top" aria-labelledby="lhero-title">
-          <div className="wrap">
+          <div className="lhero__media" aria-hidden="true">
+            <img
+              src="/photos/learn-coast.jpg"
+              alt=""
+              width={1024}
+              height={576}
+              fetchPriority="high"
+              decoding="async"
+            />
+            <div className="lhero__veil" />
+          </div>
+          <div className="wrap lhero__copy">
             <p className="kicker">How we learn</p>
             <h1 id="lhero-title">
               Lived experience.
@@ -179,6 +190,18 @@ function Learn() {
             </ul>
           </div>
         </section>
+
+        <figure className="learn-shot reveal">
+          <img
+            src="/photos/learn-trail.jpg"
+            alt="One of us walking a mountain boardwalk through open valley and snowy peaks."
+            width={1024}
+            height={576}
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>Out on the road—the same attention we bring back to the work.</figcaption>
+        </figure>
 
         <section className="learn-sec" id="world" aria-labelledby="world-title">
           <div className="wrap">
