@@ -1,97 +1,174 @@
-import { useId } from 'react'
+import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react'
+import { geoGraticule, geoOrthographic, geoPath, type GeoPermissibleObjects } from 'd3-geo'
+import { feature } from 'topojson-client'
+import type { FeatureCollection } from 'geojson'
 import { countries } from './learnCountries'
 
-const W = 900
-const H = 460
-const PAD_X = 28
-const PAD_Y = 36
+const SIZE = 640
+const CX = SIZE / 2
+const CY = SIZE / 2
+const R = 268
 
-function project(lat: number, lng: number) {
-  const x = PAD_X + ((lng + 180) / 360) * (W - PAD_X * 2)
-  const y = PAD_Y + ((90 - lat) / 180) * (H - PAD_Y * 2)
-  return { x, y }
+/** Map our labels → Natural Earth / world-atlas names. */
+const ATLAS_NAME: Record<string, string> = {
+  'United States': 'United States of America',
+  'Dominican Republic': 'Dominican Rep.',
+  England: 'United Kingdom',
+  'East Timor': 'Timor-Leste',
 }
 
-/** Soft landmass hints — approximate blobs, not a political map. */
-const lands = [
-  'M 145 118 C 190 95 250 105 268 145 C 285 185 250 210 205 205 C 160 200 120 160 145 118 Z',
-  'M 210 220 C 245 215 270 245 255 285 C 240 320 200 335 175 310 C 150 285 175 230 210 220 Z',
-  'M 390 95 C 450 80 510 95 545 130 C 575 160 560 195 510 200 C 455 205 400 175 385 140 C 375 118 370 105 390 95 Z',
-  'M 430 205 C 470 200 490 235 475 270 C 460 300 425 305 410 275 C 395 245 410 210 430 205 Z',
-  'M 500 250 C 535 245 555 275 545 305 C 535 330 505 340 490 315 C 475 290 485 255 500 250 Z',
-  'M 620 145 C 690 125 780 140 810 175 C 835 205 820 245 770 250 C 720 255 660 230 635 195 C 615 170 605 155 620 145 Z',
-  'M 700 255 C 745 250 780 280 770 320 C 760 355 720 365 690 340 C 670 315 680 260 700 255 Z',
-  'M 760 340 C 800 335 835 360 825 390 C 815 415 780 420 760 395 C 745 375 750 345 760 340 Z',
-]
+/** Too small for the 110m country layer — keep as points. */
+const POINT_ONLY = new Set(['Hong Kong', 'Maldives', 'Singapore', 'French Polynesia'])
 
 export function LearnGlobe() {
-  const gid = useId().replace(/:/g, '')
-  const dots = countries.map((c) => ({ ...c, ...project(c.lat, c.lng) }))
+  const [land, setLand] = useState<FeatureCollection | null>(null)
+  const [world, setWorld] = useState<FeatureCollection | null>(null)
+  const [rot, setRot] = useState<[number, number]>([-20, -12])
+  const reduced = useRef(false)
+  const dragging = useRef(false)
+  const last = useRef<{ x: number; y: number } | null>(null)
+
+  useEffect(() => {
+    let alive = true
+    fetch('/geo/countries-110m.json')
+      .then((r) => r.json())
+      .then((topo) => {
+        if (!alive) return
+        // world-atlas Topology objects
+        setWorld(feature(topo, topo.objects.countries) as unknown as FeatureCollection)
+        setLand(feature(topo, topo.objects.land) as unknown as FeatureCollection)
+      })
+      .catch(() => {
+        /* degrades to empty land if topo fails */
+      })
+    return () => {
+      alive = false
+    }
+  }, [])
+
+  useEffect(() => {
+    reduced.current = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (reduced.current) return
+    let raf = 0
+    let prev = performance.now()
+    const tick = (now: number) => {
+      const dt = Math.min(40, now - prev)
+      prev = now
+      if (!dragging.current) {
+        setRot(([λ, φ]) => [(λ + dt * 0.012) % 360, φ])
+      }
+      raf = requestAnimationFrame(tick)
+    }
+    raf = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(raf)
+  }, [])
+
+  const visitedAtlas = useMemo(() => {
+    const set = new Set<string>()
+    for (const c of countries) {
+      if (POINT_ONLY.has(c.name)) continue
+      set.add(ATLAS_NAME[c.name] ?? c.name)
+    }
+    return set
+  }, [])
+
+  const pointCountries = useMemo(() => countries.filter((c) => POINT_ONLY.has(c.name)), [])
+
+  const projection = useMemo(
+    () => geoOrthographic().translate([CX, CY]).scale(R).rotate([rot[0], rot[1], 0]).clipAngle(90),
+    [rot],
+  )
+  const path = useMemo(() => geoPath(projection), [projection])
+  const graticule = useMemo(() => geoGraticule().step([30, 30])(), [])
+
+  const spherePath = path({ type: 'Sphere' } as GeoPermissibleObjects) ?? ''
+  const graticulePath = path(graticule) ?? ''
+  const landPath = land ? (path(land) ?? '') : ''
+
+  const visitedPaths =
+    world?.features
+      .filter((f) => visitedAtlas.has(String(f.properties?.name ?? '')))
+      .map((f) => ({
+        name: String(f.properties?.name ?? ''),
+        d: path(f) ?? '',
+      }))
+      .filter((f) => f.d) ?? []
+
+  const points = pointCountries
+    .map((c) => {
+      const p = projection([c.lng, c.lat])
+      if (!p) return null
+      return { name: c.name, x: p[0], y: p[1] }
+    })
+    .filter(Boolean) as { name: string; x: number; y: number }[]
+
+  const onPointerDown = (e: ReactPointerEvent<SVGSVGElement>) => {
+    dragging.current = true
+    last.current = { x: e.clientX, y: e.clientY }
+    e.currentTarget.setPointerCapture(e.pointerId)
+  }
+  const onPointerMove = (e: ReactPointerEvent<SVGSVGElement>) => {
+    if (!dragging.current || !last.current) return
+    const dx = e.clientX - last.current.x
+    const dy = e.clientY - last.current.y
+    last.current = { x: e.clientX, y: e.clientY }
+    setRot(([λ, φ]) => [λ + dx * 0.35, Math.max(-40, Math.min(40, φ - dy * 0.25))])
+  }
+  const onPointerUp = () => {
+    dragging.current = false
+    last.current = null
+  }
 
   return (
-    <svg
-      className="globe"
-      viewBox={`0 0 ${W} ${H}`}
-      role="img"
-      aria-label="Quiet map of places Speedy Manta has travelled"
-    >
-      <defs>
-        <linearGradient id={`${gid}-sea`} x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#0a3a52" />
-          <stop offset="45%" stopColor="#062636" />
-          <stop offset="100%" stopColor="#03141f" />
-        </linearGradient>
-        <radialGradient id={`${gid}-glow`} cx="55%" cy="45%" r="55%">
-          <stop offset="0%" stopColor="rgba(143, 210, 230, 0.16)" />
-          <stop offset="55%" stopColor="rgba(143, 210, 230, 0.04)" />
-          <stop offset="100%" stopColor="rgba(143, 210, 230, 0)" />
-        </radialGradient>
-        <filter id={`${gid}-soft`} x="-20%" y="-20%" width="140%" height="140%">
-          <feGaussianBlur stdDeviation="1.1" />
-        </filter>
-      </defs>
+    <div className="globe-stage">
+      <svg
+        className="globe"
+        viewBox={`0 0 ${SIZE} ${SIZE}`}
+        role="img"
+        aria-label="Interactive globe of places Speedy Manta has travelled"
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={onPointerUp}
+        onPointerCancel={onPointerUp}
+      >
+        <defs>
+          <radialGradient id="globe-ocean" cx="35%" cy="30%" r="70%">
+            <stop offset="0%" stopColor="#1b6f8c" />
+            <stop offset="42%" stopColor="#0a4560" />
+            <stop offset="100%" stopColor="#031018" />
+          </radialGradient>
+          <radialGradient id="globe-shade" cx="30%" cy="28%" r="65%">
+            <stop offset="0%" stopColor="rgba(255,255,255,0.18)" />
+            <stop offset="45%" stopColor="rgba(255,255,255,0.04)" />
+            <stop offset="100%" stopColor="rgba(0,0,0,0.45)" />
+          </radialGradient>
+          <clipPath id="globe-clip">
+            <circle cx={CX} cy={CY} r={R} />
+          </clipPath>
+        </defs>
 
-      <rect x="0" y="0" width={W} height={H} rx="4" fill={`url(#${gid}-sea)`} />
-      <rect x="0" y="0" width={W} height={H} rx="4" fill={`url(#${gid}-glow)`} />
+        <circle className="globe__halo" cx={CX} cy={CY} r={R + 18} />
+        <circle cx={CX} cy={CY} r={R} fill="url(#globe-ocean)" />
 
-      {[-60, -30, 0, 30, 60].map((lat) => {
-        const y = PAD_Y + ((90 - lat) / 180) * (H - PAD_Y * 2)
-        return (
-          <line
-            key={lat}
-            x1={PAD_X}
-            x2={W - PAD_X}
-            y1={y}
-            y2={y}
-            stroke="rgba(233,248,250,0.05)"
-            strokeWidth="1"
-          />
-        )
-      })}
+        <g clipPath="url(#globe-clip)">
+          <path className="globe__graticule" d={graticulePath} />
+          {landPath ? <path className="globe__land" d={landPath} /> : null}
+          {visitedPaths.map((f) => (
+            <path key={f.name} className="globe__visited" d={f.d}>
+              <title>{f.name}</title>
+            </path>
+          ))}
+          {points.map((p) => (
+            <circle key={p.name} className="globe__point" cx={p.x} cy={p.y} r="3">
+              <title>{p.name}</title>
+            </circle>
+          ))}
+        </g>
 
-      <g opacity="0.18" filter={`url(#${gid}-soft)`}>
-        {lands.map((d, i) => (
-          <path key={i} d={d} fill="rgba(180, 220, 230, 0.55)" />
-        ))}
-      </g>
-
-      <g className="globe__dots">
-        {dots.map((d) => (
-          <circle key={d.name} cx={d.x} cy={d.y} r="2.4" className="globe__dot">
-            <title>{d.name}</title>
-          </circle>
-        ))}
-      </g>
-
-      <rect
-        x="0.5"
-        y="0.5"
-        width={W - 1}
-        height={H - 1}
-        rx="4"
-        fill="none"
-        stroke="rgba(233,248,250,0.12)"
-      />
-    </svg>
+        <path className="globe__sphere" d={spherePath} />
+        <circle cx={CX} cy={CY} r={R} fill="url(#globe-shade)" pointerEvents="none" />
+      </svg>
+      <p className="globe-hint">Drag to turn the globe</p>
+    </div>
   )
 }
