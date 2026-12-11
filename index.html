@@ -3,48 +3,312 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/logo-mark-dark.png" />
+    <link rel="apple-touch-icon" href="/logo-mark-dark.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#050d14" />
-    <title>Speedy Manta | Web development, UX design, analytics and IT</title>
+    <meta name="color-scheme" content="dark" />
+    <title>Speedy Manta | Web Development, UX Design, Analytics &amp; IT</title>
     <meta
       name="description"
-      content="Speedy Manta is a digital studio run by Kiera Dube and Aazir Munir. Web development, UX design, analytics and IT infrastructure, built fast and thought through."
+      content="Speedy Manta is a remote digital studio run by Kiera Dube and Aazir Munir. We build websites, UX, analytics and IT infrastructure—thought through first, then delivered fast."
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="author" content="Speedy Manta" />
+    <meta
+      name="keywords"
+      content="Speedy Manta, web development, UX design, analytics, IT infrastructure, digital studio, remote agency, Kiera Dube, Aazir Munir"
     />
     <link rel="canonical" href="https://speedymanta.com/" />
+    <link rel="alternate" type="text/plain" title="LLM summary" href="https://speedymanta.com/llms.txt" />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="Speedy Manta" />
     <meta property="og:url" content="https://speedymanta.com/" />
     <meta property="og:title" content="Speedy Manta | Built fast. Thought through." />
     <meta
       property="og:description"
-      content="A digital studio for web development, UX design, analytics and IT infrastructure. Run by Kiera Dube and Aazir Munir."
+      content="A remote digital studio for web development, UX design, analytics and IT infrastructure. Run by Kiera Dube and Aazir Munir."
     />
     <meta property="og:image" content="https://speedymanta.com/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="A freediver swimming beneath a manta ray, with the words Built fast. Thought through." />
+    <meta
+      property="og:image:alt"
+      content="A freediver swimming beneath a manta ray, with the words Built fast. Thought through."
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Speedy Manta | Built fast. Thought through." />
     <meta
       name="twitter:description"
-      content="A digital studio for web development, UX design, analytics and IT infrastructure."
+      content="A remote digital studio for web development, UX design, analytics and IT infrastructure."
     />
     <meta name="twitter:image" content="https://speedymanta.com/og-image.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="A freediver swimming beneath a manta ray, with the words Built fast. Thought through."
+    />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Speedy Manta",
-        "url": "https://speedymanta.com/",
-        "logo": "https://speedymanta.com/logo-mark-dark.png",
-        "image": "https://speedymanta.com/og-image.jpg",
-        "description": "A digital studio run by Kiera Dube and Aazir Munir. Web development, UX design, analytics and IT infrastructure.",
-        "email": "requests@speedymanta.com",
-        "areaServed": "Worldwide",
-        "serviceType": ["Web Development", "UX Design", "Analytics", "IT Infrastructure"],
-        "founder": [
-          { "@type": "Person", "name": "Kiera Dube", "jobTitle": "UX Designer and Researcher" },
-          { "@type": "Person", "name": "Aazir Munir", "url": "https://aazirmunir.com/" }
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://speedymanta.com/#organization",
+            "name": "Speedy Manta",
+            "url": "https://speedymanta.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "@id": "https://speedymanta.com/#logo",
+              "url": "https://speedymanta.com/logo-mark-dark.png",
+              "contentUrl": "https://speedymanta.com/logo-mark-dark.png",
+              "caption": "Speedy Manta"
+            },
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://speedymanta.com/og-image.jpg",
+              "width": 1200,
+              "height": 630
+            },
+            "email": "requests@speedymanta.com",
+            "description": "A remote digital studio for web development, UX design, analytics and IT infrastructure.",
+            "founder": [
+              { "@id": "https://speedymanta.com/#kiera-dube" },
+              { "@id": "https://speedymanta.com/#aazir-munir" }
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "requests@speedymanta.com",
+              "url": "https://speedymanta.com/#contact",
+              "availableLanguage": ["English"]
+            },
+            "areaServed": {
+              "@type": "Place",
+              "name": "Worldwide"
+            },
+            "knowsAbout": [
+              "Web development",
+              "UX design",
+              "User research",
+              "Web analytics",
+              "IT infrastructure",
+              "Product design"
+            ]
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://speedymanta.com/#business",
+            "name": "Speedy Manta",
+            "url": "https://speedymanta.com/",
+            "image": "https://speedymanta.com/og-image.jpg",
+            "logo": "https://speedymanta.com/logo-mark-dark.png",
+            "description": "Speedy Manta is a remote digital studio run by Kiera Dube and Aazir Munir. We think through problems carefully, then build websites, UX, analytics and IT infrastructure quickly.",
+            "email": "requests@speedymanta.com",
+            "areaServed": "Worldwide",
+            "serviceType": [
+              "Web Development",
+              "UX Design",
+              "Analytics",
+              "IT Infrastructure"
+            ],
+            "founder": [
+              { "@id": "https://speedymanta.com/#kiera-dube" },
+              { "@id": "https://speedymanta.com/#aazir-munir" }
+            ],
+            "parentOrganization": { "@id": "https://speedymanta.com/#organization" },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Speedy Manta services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "@id": "https://speedymanta.com/#service-web-development",
+                    "name": "Web Development",
+                    "description": "Websites, web apps and content platforms that load fast, read clearly, and are easy for your team to run long after launch.",
+                    "provider": { "@id": "https://speedymanta.com/#business" },
+                    "areaServed": "Worldwide",
+                    "serviceType": "Web Development"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "@id": "https://speedymanta.com/#service-ux-design",
+                    "name": "UX Design",
+                    "description": "Research, flows and interfaces shaped around the people using them, so the thing you ship is clear on the first try.",
+                    "provider": { "@id": "https://speedymanta.com/#business" },
+                    "areaServed": "Worldwide",
+                    "serviceType": "UX Design"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "@id": "https://speedymanta.com/#service-analytics",
+                    "name": "Analytics",
+                    "description": "Tracking, dashboards and reporting that show what is working and what to fix next.",
+                    "provider": { "@id": "https://speedymanta.com/#business" },
+                    "areaServed": "Worldwide",
+                    "serviceType": "Analytics"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "@id": "https://speedymanta.com/#service-it-infrastructure",
+                    "name": "IT Infrastructure",
+                    "description": "Hosting, cloud, security and the systems underneath, set up to stay quick, stable and easy to look after.",
+                    "provider": { "@id": "https://speedymanta.com/#business" },
+                    "areaServed": "Worldwide",
+                    "serviceType": "IT Infrastructure"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://speedymanta.com/#website",
+            "url": "https://speedymanta.com/",
+            "name": "Speedy Manta",
+            "description": "Digital studio for web development, UX design, analytics and IT infrastructure.",
+            "publisher": { "@id": "https://speedymanta.com/#organization" },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://speedymanta.com/#webpage",
+            "url": "https://speedymanta.com/",
+            "name": "Speedy Manta | Web Development, UX Design, Analytics & IT",
+            "description": "Speedy Manta is a remote digital studio run by Kiera Dube and Aazir Munir. We build websites, UX, analytics and IT infrastructure—thought through first, then delivered fast.",
+            "isPartOf": { "@id": "https://speedymanta.com/#website" },
+            "about": { "@id": "https://speedymanta.com/#business" },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://speedymanta.com/og-image.jpg",
+              "width": 1200,
+              "height": 630
+            },
+            "inLanguage": "en",
+            "dateModified": "2026-12-11",
+            "speakable": {
+              "@type": "SpeakableSpecification",
+              "cssSelector": ["#hero-title", ".hero__lede", "#services-title"]
+            },
+            "mainEntity": { "@id": "https://speedymanta.com/#business" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://speedymanta.com/#kiera-dube",
+            "name": "Kiera Dube",
+            "jobTitle": "UX Designer and Researcher",
+            "worksFor": { "@id": "https://speedymanta.com/#organization" },
+            "description": "Thoughtful UX designer and researcher; co-founder of Speedy Manta."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://speedymanta.com/#aazir-munir",
+            "name": "Aazir Munir",
+            "jobTitle": "Founder",
+            "url": "https://aazirmunir.com/",
+            "sameAs": ["https://aazirmunir.com/"],
+            "worksFor": { "@id": "https://speedymanta.com/#organization" },
+            "description": "Co-founder of Speedy Manta. Background in physics, philosophy, and building digital products and AI-powered tools."
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://speedymanta.com/#faq",
+            "url": "https://speedymanta.com/#faq",
+            "isPartOf": { "@id": "https://speedymanta.com/#webpage" },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Who will I be working with?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The people whose names are on the door. You talk to us directly, from the first call to long after launch."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where are you based?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We work remotely, and have for years while travelling. We are used to working clearly and calmly across time zones."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How long does a project take?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on the scope. A discovery sprint gives you a clear plan and timeline before you commit to a build."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What tools and technology do you use?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Whatever fits the problem and the team who will run it, rather than the other way around."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you work with nonprofits?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We care about work that helps people, and we hold every project to the same standard of care, whoever it is for."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://speedymanta.com/#service-list",
+            "name": "Speedy Manta services",
+            "itemListOrder": "https://schema.org/ItemListOrderAscending",
+            "numberOfItems": 4,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Web Development",
+                "url": "https://speedymanta.com/#services",
+                "item": { "@id": "https://speedymanta.com/#service-web-development" }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "UX Design",
+                "url": "https://speedymanta.com/#services",
+                "item": { "@id": "https://speedymanta.com/#service-ux-design" }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Analytics",
+                "url": "https://speedymanta.com/#services",
+                "item": { "@id": "https://speedymanta.com/#service-analytics" }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "IT Infrastructure",
+                "url": "https://speedymanta.com/#services",
+                "item": { "@id": "https://speedymanta.com/#service-it-infrastructure" }
+              }
+            ]
+          }
         ]
       }
     </script>

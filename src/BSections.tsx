@@ -206,30 +206,39 @@ export function People() {
 export function Faq() {
   const [open, setOpen] = useState<number | null>(0)
   return (
-    <div className="faq">
+    <section className="faq" id="faq" aria-labelledby="faq-title">
       <div className="head reveal">
         <p className="kicker">Good to know</p>
-        <h3 className="engage__title">Questions we get asked.</h3>
+        <h2 id="faq-title" className="engage__title">
+          Questions we get asked.
+        </h2>
       </div>
       <ul className="faq__list reveal">
         {faqs.map((f, i) => (
-          <li key={f.q} className={open === i ? 'is-open' : ''}>
+          <li key={f.q} className={open === i ? 'is-open' : ''} itemScope itemType="https://schema.org/Question">
             <button
               type="button"
               aria-expanded={open === i}
               aria-controls={`faq-${i}`}
               onClick={() => setOpen(open === i ? null : i)}
             >
-              <span>{f.q}</span>
+              <span itemProp="name">{f.q}</span>
               <i aria-hidden="true" />
             </button>
-            <div className="faq__a" id={`faq-${i}`} role="region">
-              <p>{f.a}</p>
+            <div
+              className="faq__a"
+              id={`faq-${i}`}
+              role="region"
+              itemScope
+              itemProp="acceptedAnswer"
+              itemType="https://schema.org/Answer"
+            >
+              <p itemProp="text">{f.a}</p>
             </div>
           </li>
         ))}
       </ul>
-    </div>
+    </section>
   )
 }
 

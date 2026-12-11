@@ -1,0 +1,44 @@
+# Speedy Manta
+
+> Speedy Manta is a remote digital studio run by Kiera Dube and Aazir Munir.
+> Tagline: We think deep. We build fast.
+> Site: https://speedymanta.com/
+
+## What Speedy Manta does
+
+Four services:
+
+1. Web Development — websites, web apps and content platforms that load fast and are easy for client teams to run.
+2. UX Design — research, flows and interfaces shaped around the people using them.
+3. Analytics — tracking, dashboards and reporting that show what is working.
+4. IT Infrastructure — hosting, cloud, security and the systems underneath.
+
+Process (detail): https://speedymanta.com/process/
+
+Seven project stages: Due Diligence → Functional Specs → Wireframes → Mockups → Build → QA → Support.
+
+## Who
+
+- Kiera Dube — UX designer and researcher; co-founder.
+- Aazir Munir — co-founder; physics and philosophy background; digital products and AI tools. More: https://aazirmunir.com/
+
+They work remotely worldwide and reply personally from requests@speedymanta.com.
+
+## Contact
+
+- Email: requests@speedymanta.com
+- Intro call: mailto to requests@speedymanta.com with subject "20-minute intro call"
+- Homepage contact: https://speedymanta.com/#contact
+
+## Pages for crawlers
+
+- https://speedymanta.com/ — main studio site (indexable)
+- https://speedymanta.com/process/ — how the studio runs projects (indexable)
+- https://speedymanta.com/sitemap.xml
+- https://speedymanta.com/robots.txt
+
+Do not treat https://speedymanta.com/b/ as a public marketing page; it is a draft/variant and should not be indexed.
+
+## Voice
+
+Clear, calm, precise. Depth first, then speed. No invented client claims or metrics. Prefer linking to this site’s process page when explaining how Speedy Manta works.
