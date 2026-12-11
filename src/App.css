@@ -42,14 +42,6 @@
   top: 1rem;
 }
 
-.kicker {
-  font-family: var(--font-display);
-  font-size: 1.05rem;
-  font-weight: 500;
-  color: var(--glow);
-  margin-bottom: 1.1rem;
-}
-
 h2 {
   font-size: clamp(2.2rem, 5.4vw, 4.6rem);
   font-weight: 700;
@@ -1310,7 +1302,7 @@ h2 {
 }
 
 .dive__text h3 {
-  margin: 0.6rem 0 1rem;
+  margin: 0 0 1rem;
   font-size: clamp(1.8rem, 3.6vw, 3rem);
   line-height: 1.04;
   letter-spacing: -0.02em;
@@ -1318,7 +1310,7 @@ h2 {
   color: var(--foam);
 }
 
-.dive__text p:not(.kicker) {
+.dive__text p {
   margin: 0;
   max-width: 38ch;
   line-height: 1.6;
@@ -1344,10 +1336,6 @@ h2 {
   grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
   gap: 0.4rem clamp(1.5rem, 5vw, 4rem);
   align-items: end;
-}
-
-.dive--wide .dive__text .kicker {
-  grid-column: 1 / -1;
 }
 
 .dive--wide .dive__text h3 {

@@ -51,7 +51,6 @@ function Dive({
   w,
   h,
   variant,
-  kicker,
   title,
   children,
 }: {
@@ -60,13 +59,11 @@ function Dive({
   w: number
   h: number
   variant: 'split' | 'wide' | 'deep'
-  kicker: string
   title: string
   children: React.ReactNode
 }) {
   const text = (
     <div className="dive__text reveal">
-      <p className="kicker">{kicker}</p>
       <h3>{title}</h3>
       <p>{children}</p>
     </div>
@@ -166,7 +163,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
           w={896}
           h={1024}
           alt="One of us diving down through bright blue water, sunlight and bubbles streaming above."
-          kicker="Not just a metaphor"
           title="We actually go down there."
         >
           The ocean is where we do our best thinking. Slow breath, no
@@ -178,7 +174,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
           <div className="wrap">
             <Band m={50} label="Sunlight zone" note="Plenty of light. Easy to move fast up here." />
             <div className="head reveal">
-              <p className="kicker">What we do</p>
               <h2 id="services-title">Four things, done with care.</h2>
             </div>
             <ol className="rows">
@@ -201,7 +196,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
           w={1600}
           h={901}
           alt="One of us swimming over a reef while a large dark manta ray glides past."
-          kicker="Why a manta"
           title="Fast, graceful, in no hurry to prove it."
         >
           That is the pace we want to work at. Quick where it counts, calm
@@ -212,7 +206,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
           <div className="wrap">
             <Band m={1000} label="Midnight zone begins" note="No sunlight at all. Only what you bring down with you." />
             <div className="head reveal">
-              <p className="kicker">How we work</p>
               <h2 id="approach-title">Depth first. Then speed.</h2>
             </div>
             <ol className="steps">
@@ -250,7 +243,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
           w={1600}
           h={900}
           alt="One of us gliding through dark blue open water, lit from above."
-          kicker="Down here"
           title="Quiet enough to think."
         >
           Out past the light there is very little noise. That is where the
@@ -262,7 +254,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
             <Band m={2500} label="Still descending" note="Cold, quiet and unhurried. This is where the real thinking happens." />
             <div className="studio__grid">
               <div className="reveal">
-                <p className="kicker">The studio</p>
                 <h2 id="studio-title">People who care how deep it goes.</h2>
               </div>
               <div className="studio__text reveal">
@@ -306,7 +297,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
         <section className="contact" id="contact" aria-labelledby="contact-title">
           <div className="wrap">
             <Band m={4000} label="The abyss begins" note="Crushing pressure, total dark. The few things that live here glow." />
-            <p className="kicker reveal">Say hello</p>
             <h2 id="contact-title" className="reveal">
               Something worth going deep on?
             </h2>

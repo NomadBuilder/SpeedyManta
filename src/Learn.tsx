@@ -89,7 +89,6 @@ function Learn() {
             <div className="lhero__veil" />
           </div>
           <div className="wrap lhero__copy">
-            <p className="kicker">How we learn</p>
             <h1 id="lhero-title">
               Lived experience.
               <br />
@@ -139,7 +138,6 @@ function Learn() {
           <div className="wrap">
             <Band m={80} label="Sunlight zone" note="Long inputs. Slow thinking." />
             <div className="head reveal">
-              <p className="kicker">We read</p>
               <h2 id="reading-title">About a hundred books a year. On purpose.</h2>
               <p>
                 Not as a flex—as training. Deep reading keeps our attention long enough for hard problems, and keeps our
@@ -207,7 +205,6 @@ function Learn() {
           <div className="wrap">
             <Band m={600} label="Twilight zone" note="The map is part of the practice." />
             <div className="head reveal">
-              <p className="kicker">We travel</p>
               <h2 id="world-title">The road is part of the curriculum.</h2>
               <p>
                 Years of living and working across continents changed how we listen. Each place left a mark on how we
@@ -236,7 +233,6 @@ function Learn() {
           <div className="wrap">
             <Band m={1500} label="Midnight zone" note="Inspiration has a human face." />
             <div className="head reveal">
-              <p className="kicker">We meet people</p>
               <h2 id="people-title">Inspiration comes from the humans in front of us.</h2>
               <p>
                 AI can remix patterns. It cannot sit with someone in a market stall, a boardroom or a hostel kitchen and
@@ -258,7 +254,6 @@ function Learn() {
           <div className="wrap">
             <Band m={2800} label="Still descending" note="The industry, in person." />
             <div className="head reveal">
-              <p className="kicker">We show up</p>
               <h2 id="events-title">Events, panels, and the craft in public.</h2>
               <p>
                 Staying current is not a newsletter habit alone. We go to marketing and tech events in many countries,
@@ -280,7 +275,6 @@ function Learn() {
           <div className="wrap">
             <Band m={4200} label="The abyss begins" note="What this means for your project." />
             <div className="beyond__panel reveal">
-              <p className="kicker">Beyond the AI default</p>
               <h2 id="beyond-title">You get partners who have been somewhere.</h2>
               <p>
                 Tools matter. We use them. What you cannot buy from a model is the judgment that comes from reading

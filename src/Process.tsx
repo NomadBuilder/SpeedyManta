@@ -369,9 +369,6 @@ function StageSection({ s }: { s: Stage }) {
             {String(s.n).padStart(2, '0')}
           </span>
           <div>
-            <p className="kicker">
-              Step {s.n} of {stages.length}
-            </p>
             <h2 id={`${s.id}-title`}>{s.name}</h2>
             <p className="pstep__q">{s.question}</p>
           </div>
@@ -417,7 +414,6 @@ function Process() {
       <main id="main">
         <section className="phero" id="top" aria-labelledby="phero-title">
           <div className="wrap">
-            <p className="kicker">How we work</p>
             <h1 id="phero-title">
               Seven steps down.
               <br />
@@ -451,7 +447,6 @@ function Process() {
             <Band m={60} label="Sunlight zone" note="Why we spend so long before we build anything." />
             <div className="why__grid">
               <div className="reveal">
-                <p className="kicker">Why this order</p>
                 <h2 id="why-title">The deeper we go first, the faster we move after.</h2>
               </div>
               <p className="why__lede reveal">
@@ -499,7 +494,6 @@ function Process() {
             <Band m={300} label="Heading back up" note="You can see the light from here. This is where it starts." />
             <div className="intro__grid">
               <div className="reveal">
-                <p className="kicker">How a project starts</p>
                 <h2 id="intro-title">Start with a 20-minute call.</h2>
                 <p className="intro__lede">
                   The best way to find out whether we are right for each other is to talk. It is short, and you do not
