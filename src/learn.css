@@ -174,26 +174,83 @@
   padding: 0;
   border: 0;
   background: none;
-  max-width: 56rem;
+  max-width: 40rem;
+}
+
+.globe-stage {
+  position: relative;
+  touch-action: none;
+  user-select: none;
 }
 
 .globe {
   display: block;
   width: 100%;
   height: auto;
+  cursor: grab;
 }
 
-.globe__dot {
-  fill: rgba(243, 236, 221, 0.78);
-  opacity: 0.72;
+.globe:active {
+  cursor: grabbing;
+}
+
+.globe__halo {
+  fill: none;
+  stroke: rgba(243, 236, 221, 0.1);
+  stroke-width: 1;
+}
+
+.globe__graticule {
+  fill: none;
+  stroke: rgba(233, 248, 250, 0.1);
+  stroke-width: 0.6;
+}
+
+.globe__land {
+  fill: rgba(120, 170, 185, 0.22);
+  stroke: rgba(233, 248, 250, 0.08);
+  stroke-width: 0.4;
+}
+
+.globe__visited {
+  fill: rgba(243, 236, 221, 0.55);
+  stroke: rgba(243, 236, 221, 0.35);
+  stroke-width: 0.45;
+}
+
+.globe__point {
+  fill: rgba(243, 236, 221, 0.9);
+  stroke: rgba(3, 16, 24, 0.35);
+  stroke-width: 0.6;
+}
+
+.globe__sphere {
+  fill: none;
+  stroke: rgba(243, 236, 221, 0.28);
+  stroke-width: 1.2;
+  pointer-events: none;
+}
+
+.globe-hint {
+  margin: 0.65rem 0 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--foam-dim);
+  opacity: 0.8;
 }
 
 .globe-caption {
-  margin: 1rem 0 0;
+  margin: 0.85rem 0 0;
   max-width: 40rem;
   font-size: 0.98rem;
   line-height: 1.5;
   color: var(--foam-dim);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .globe-hint {
+    display: none;
+  }
 }
 
 .meet__grid,
