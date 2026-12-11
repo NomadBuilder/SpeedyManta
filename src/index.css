@@ -1,0 +1,92 @@
+:root {
+  --surface: #c4f6f8;
+  --shallows: #55cfe1;
+  --reef: #1fa3bf;
+  --twilight: #0a4e69;
+  --deep: #072e45;
+  --midnight: #041a2b;
+  --abyss: #02090f;
+  --ink: #031a24;
+  --foam: #e9f8fa;
+  --foam-dim: rgba(233, 248, 250, 0.72);
+  --glow: #f3ecdd;
+  --line-dark: rgba(233, 248, 250, 0.16);
+
+  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, monospace;
+
+  --gutter: clamp(1.25rem, 4.5vw, 4rem);
+  --max: 82rem;
+  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+
+  color: var(--foam);
+  background: var(--abyss);
+  font-family: var(--font-display);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--abyss);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+::selection {
+  background: var(--glow);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--glow);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal,
+  .hero h1 .line > span,
+  .hero__lede,
+  .hero__actions,
+  .hero__logo {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
