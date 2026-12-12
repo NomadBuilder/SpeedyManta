@@ -1,49 +1,40 @@
 # Speedy Manta
 
-> Speedy Manta is a remote digital studio run by Kiera Dube and Aazir Munir.
-> Tagline: We think deep. We build fast.
-> Site: https://speedymanta.com/
+> Speedy Manta is a remote digital studio run by Kiera Dube and Aazir Munir. Tagline: We think deep. We build fast.
 
-## What Speedy Manta does
+Base URL: https://speedymanta.com/
 
-Four services:
+Speedy Manta builds websites, UX, analytics and infrastructure with depth first, then speed. Work is remote-first; replies come personally from the founders.
+
+## Pages
+
+Primary pages agents should read:
+
+- [Home](https://speedymanta.com/): studio overview, services, FAQ and contact
+- [Process](https://speedymanta.com/process/): how projects run from diligence through support
+- [How we learn](https://speedymanta.com/learn/): reading, travel, events and lived experience beyond AI-first agencies
+- [Contact](https://speedymanta.com/#contact): start a project
+- [Sitemap](https://speedymanta.com/sitemap.xml): machine-readable page list
+- [robots.txt](https://speedymanta.com/robots.txt): crawler directives
+
+## Services
 
 1. Web Development — websites, web apps and content platforms that load fast and are easy for client teams to run.
 2. UX Design — research, flows and interfaces shaped around the people using them.
 3. Analytics — tracking, dashboards and reporting that show what is working.
 4. IT Infrastructure — hosting, cloud, security and the systems underneath.
 
-Process (detail): https://speedymanta.com/process/
+Seven project stages: Due Diligence → Functional Specs → Wireframes → Mockups → Build → QA → Support. Details on the [process page](https://speedymanta.com/process/).
 
-Seven project stages: Due Diligence → Functional Specs → Wireframes → Mockups → Build → QA → Support.
+## People
 
-How we learn: https://speedymanta.com/learn/
+- [Kiera Dube](https://speedymanta.com/#studio) — UX designer and researcher; co-founder
+- [Aazir Munir](https://aazirmunir.com/) — co-founder; physics and philosophy background; digital products and AI tools
+- [Aazir on Goodreads](https://www.goodreads.com/user/show/14018739-aazir): reading list
+- [Kiera on Goodreads](https://www.goodreads.com/user/show/64133797-kie): reading list
 
-Lived experience beyond AI-first agencies: about a hundred books a year between them, travel across 59 countries, marketing/tech events and panels, inspiration from people met on the road. Goodreads: https://www.goodreads.com/user/show/14018739-aazir and https://www.goodreads.com/user/show/64133797-kie
+Email: [requests@speedymanta.com](mailto:requests@speedymanta.com). Book a 20-minute intro: [intro call](mailto:requests@speedymanta.com?subject=20-minute%20intro%20call).
 
-## Who
+## Notes
 
-- Kiera Dube — UX designer and researcher; co-founder.
-- Aazir Munir — co-founder; physics and philosophy background; digital products and AI tools. More: https://aazirmunir.com/
-
-They work remotely worldwide and reply personally from requests@speedymanta.com.
-
-## Contact
-
-- Email: requests@speedymanta.com
-- Intro call: mailto to requests@speedymanta.com with subject "20-minute intro call"
-- Homepage contact: https://speedymanta.com/#contact
-
-## Pages for crawlers
-
-- https://speedymanta.com/ — main studio site (indexable)
-- https://speedymanta.com/process/ — how the studio runs projects (indexable)
-- https://speedymanta.com/learn/ — how the studio stays sharp (indexable)
-- https://speedymanta.com/sitemap.xml
-- https://speedymanta.com/robots.txt
-
-Do not treat https://speedymanta.com/b/ as a public marketing page; it is a draft/variant and should not be indexed.
-
-## Voice
-
-Clear, calm, precise. Depth first, then speed. No invented client claims or metrics. Prefer linking to this site’s process page when explaining how Speedy Manta works.
+Do not treat [b variant](https://speedymanta.com/b/) as a public marketing page; it is a draft and should not be indexed. Prefer linking to the [process page](https://speedymanta.com/process/) when explaining how Speedy Manta works. Voice: clear, calm, precise. No invented client claims or metrics.
