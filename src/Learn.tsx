@@ -247,6 +247,32 @@ function Learn() {
                 </li>
               ))}
             </ul>
+
+            <div className="learn-pair reveal" aria-label="Working from the road">
+              <figure className="learn-pair__shot">
+                <Photo
+                  base="/photos/learn-work-monkey"
+                  alt="Working on a laptop on a balcony while a monkey sits on the railing nearby."
+                  width={840}
+                  height={1120}
+                  smWidth={420}
+                  smSuffix="-420"
+                  sizes="(max-width: 720px) 46vw, 22rem"
+                />
+              </figure>
+              <figure className="learn-pair__shot">
+                <Photo
+                  base="/photos/learn-work-balcony"
+                  alt="Working on a laptop on an outdoor balcony overlooking green hills."
+                  width={840}
+                  height={1120}
+                  smWidth={420}
+                  smSuffix="-420"
+                  sizes="(max-width: 720px) 46vw, 22rem"
+                />
+              </figure>
+              <p className="learn-pair__cap">The office moves. The attention stays.</p>
+            </div>
           </div>
         </section>
 
@@ -300,7 +326,7 @@ function Learn() {
           <div className="foot__meta">
             <a href="/#services">Services</a>
             <a href="/process/">Process</a>
-            <a href="/learn/">Learn</a>
+            <a href="/learn/">How we learn</a>
             <a href="/#faq">FAQ</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <p>&copy; {new Date().getFullYear()} Speedy Manta</p>

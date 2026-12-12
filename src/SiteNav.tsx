@@ -63,7 +63,7 @@ export function SiteNav({ page }: { page: Page }) {
           aria-current={page === 'learn' ? 'page' : undefined}
           onPointerEnter={() => prefetch('/learn/')}
         >
-          Learn
+          How we learn
         </a>
         <a href={home ? '#faq' : '/#faq'}>FAQ</a>
         <a className="nav__cta" href={`mailto:${EMAIL}`}>
