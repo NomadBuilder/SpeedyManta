@@ -1167,12 +1167,28 @@ h2 {
   flex-wrap: wrap;
 }
 
+.foot__brand {
+  display: grid;
+  gap: 0.65rem;
+  max-width: 22rem;
+}
+
 .foot__name {
+  margin: 0;
   font-size: clamp(2rem, 5vw, 3.6rem);
   font-weight: 800;
   font-variation-settings: 'wdth' 82;
   letter-spacing: -0.04em;
   line-height: 1;
+}
+
+.foot__give {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--foam-dim);
+  max-width: 28ch;
 }
 
 .foot__meta {
