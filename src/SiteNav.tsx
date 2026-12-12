@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useId, useState } from 'react'
 
 type Page = 'home' | 'process' | 'learn'
 
@@ -19,6 +19,9 @@ function prefetch(href: string) {
 
 export function SiteNav({ page }: { page: Page }) {
   const home = page === 'home'
+  const [open, setOpen] = useState(false)
+  const [mobile, setMobile] = useState(false)
+  const navId = useId()
 
   useEffect(() => {
     const run = () => {
@@ -36,23 +39,74 @@ export function SiteNav({ page }: { page: Page }) {
     return () => window.clearTimeout(t)
   }, [])
 
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 560px)')
+    const sync = () => {
+      setMobile(mq.matches)
+      if (!mq.matches) setOpen(false)
+    }
+    sync()
+    mq.addEventListener('change', sync)
+    return () => mq.removeEventListener('change', sync)
+  }, [])
+
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOpen(false)
+    }
+    const prev = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    window.addEventListener('keydown', onKey)
+    return () => {
+      document.body.style.overflow = prev
+      window.removeEventListener('keydown', onKey)
+    }
+  }, [open])
+
+  const close = () => setOpen(false)
+  const panelInert = mobile && !open
+
   return (
-    <header className="nav">
+    <header className={`nav${open ? ' nav--open' : ''}`}>
       <a
         className="nav__brand"
         href={home ? '#top' : '/'}
         aria-label={home ? 'Speedy Manta, back to top' : 'Speedy Manta, home'}
         onPointerEnter={() => prefetch('/')}
+        onClick={close}
       >
         <img src="/logo-mark-light.webp" alt="" width={36} height={39} decoding="async" />
         <span className="nav__name">Speedy Manta</span>
       </a>
-      <nav className="nav__links" aria-label="Primary">
-        <a href={home ? '#services' : '/#services'}>Services</a>
+
+      <button
+        type="button"
+        className="nav__toggle"
+        aria-expanded={open}
+        aria-controls={navId}
+        aria-label={open ? 'Close menu' : 'Open menu'}
+        onClick={() => setOpen((v) => !v)}
+      >
+        <span className="nav__toggle-bars" aria-hidden="true" />
+      </button>
+
+      <div className="nav__scrim" onClick={close} aria-hidden="true" />
+
+      <nav
+        id={navId}
+        className="nav__links"
+        aria-label="Primary"
+        inert={panelInert || undefined}
+      >
+        <a href={home ? '#services' : '/#services'} onClick={close}>
+          Services
+        </a>
         <a
           href="/process/"
           aria-current={page === 'process' ? 'page' : undefined}
           onPointerEnter={() => prefetch('/process/')}
+          onClick={close}
         >
           Process
         </a>
@@ -60,10 +114,11 @@ export function SiteNav({ page }: { page: Page }) {
           href="/learn/"
           aria-current={page === 'learn' ? 'page' : undefined}
           onPointerEnter={() => prefetch('/learn/')}
+          onClick={close}
         >
           Why us
         </a>
-        <a className="nav__cta" href={home ? '#contact' : '/#contact'}>
+        <a className="nav__cta" href={home ? '#contact' : '/#contact'} onClick={close}>
           Start<span className="nav__cta-more"> a project</span>
         </a>
       </nav>
