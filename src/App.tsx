@@ -294,7 +294,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
               </div>
             </div>
 
-            {B && <People />}
+            <People />
 
             <ul className="beliefs">
               {beliefs.map((b, i) => (
