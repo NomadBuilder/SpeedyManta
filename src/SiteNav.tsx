@@ -1,7 +1,5 @@
 import { useEffect } from 'react'
 
-const EMAIL = 'requests@speedymanta.com'
-
 type Page = 'home' | 'process' | 'learn'
 
 const PREFETCH = ['/', '/process/', '/learn/'] as const
@@ -63,10 +61,9 @@ export function SiteNav({ page }: { page: Page }) {
           aria-current={page === 'learn' ? 'page' : undefined}
           onPointerEnter={() => prefetch('/learn/')}
         >
-          How we learn
+          Why us
         </a>
-        <a href={home ? '#faq' : '/#faq'}>FAQ</a>
-        <a className="nav__cta" href={`mailto:${EMAIL}`}>
+        <a className="nav__cta" href={home ? '#contact' : '/#contact'}>
           Start<span className="nav__cta-more"> a project</span>
         </a>
       </nav>

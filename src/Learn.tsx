@@ -326,7 +326,7 @@ function Learn() {
           <div className="foot__meta">
             <a href="/#services">Services</a>
             <a href="/process/">Process</a>
-            <a href="/learn/">How we learn</a>
+            <a href="/learn/">Why us</a>
             <a href="/#faq">FAQ</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <p>&copy; {new Date().getFullYear()} Speedy Manta</p>
