@@ -29,7 +29,7 @@
 
 .nphero__media img {
   object-fit: cover;
-  object-position: 50% 40%;
+  object-position: 55% 35%;
 }
 
 .nphero__veil {
@@ -140,7 +140,7 @@
   width: 100%;
   height: clamp(16rem, 42vw, 28rem);
   object-fit: cover;
-  object-position: center 45%;
+  object-position: center 40%;
 }
 
 .np-steps {

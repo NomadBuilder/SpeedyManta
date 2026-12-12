@@ -2,7 +2,7 @@ import { useEffect, useId, useState } from 'react'
 
 type Page = 'home' | 'process' | 'learn' | 'nonprofits'
 
-const PREFETCH = ['/', '/process/', '/learn/', '/nonprofits/'] as const
+const PREFETCH = ['/', '/process/', '/learn/'] as const
 
 function prefetch(href: string) {
   if (typeof document === 'undefined') return
@@ -117,14 +117,6 @@ export function SiteNav({ page }: { page: Page }) {
           onClick={close}
         >
           Why us
-        </a>
-        <a
-          href="/nonprofits/"
-          aria-current={page === 'nonprofits' ? 'page' : undefined}
-          onPointerEnter={() => prefetch('/nonprofits/')}
-          onClick={close}
-        >
-          Nonprofits
         </a>
         <a className="nav__cta" href={home ? '#contact' : '/#contact'} onClick={close}>
           Start<span className="nav__cta-more"> a project</span>
