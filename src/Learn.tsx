@@ -1,13 +1,9 @@
-import { lazy, Suspense } from 'react'
 import './App.css'
 import './learn.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
+import { LearnGlobe } from './LearnGlobe'
 import { Photo } from './Photo'
 import { SiteNav } from './SiteNav'
-
-const LearnGlobe = lazy(() =>
-  import('./LearnGlobe').then((m) => ({ default: m.LearnGlobe })),
-)
 
 const EMAIL = 'requests@speedymanta.com'
 
@@ -218,9 +214,7 @@ function Learn() {
 
             <div className="world__layout reveal">
               <figure className="globe-wrap">
-                <Suspense fallback={<div className="globe-stage" aria-hidden="true" />}>
-                  <LearnGlobe />
-                </Suspense>
+                <LearnGlobe />
               </figure>
               <aside className="world__aside">
                 <p className="world__aside-copy">
