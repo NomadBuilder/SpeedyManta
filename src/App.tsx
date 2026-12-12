@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import './App.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
 import { Engagements, EnquiryForm, Faq, InTheWater, People, ServiceIncludes, Shelf } from './BSections'
@@ -102,6 +103,15 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
   const B = variant === 'b'
   useReveal()
   useDescent(variant)
+
+  useEffect(() => {
+    const id = window.location.hash.replace(/^#/, '')
+    if (!id) return
+    const go = () => document.getElementById(id)?.scrollIntoView()
+    go()
+    const t = window.setTimeout(go, 50)
+    return () => window.clearTimeout(t)
+  }, [])
 
   return (
     <div className={B ? 'site site--b' : 'site'}>
