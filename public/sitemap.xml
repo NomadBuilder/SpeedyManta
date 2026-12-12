@@ -27,4 +27,11 @@
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://speedymanta.com/learn/" />
   </url>
+  <url>
+    <loc>https://speedymanta.com/nonprofits/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speedymanta.com/nonprofits/" />
+  </url>
 </urlset>

@@ -3,7 +3,14 @@ import './b.css'
 
 const EMAIL = 'requests@speedymanta.com'
 
-const faqs = [
+type FaqItem = {
+  q: string
+  a: string
+  href?: string
+  hrefLabel?: string
+}
+
+const faqs: FaqItem[] = [
   {
     q: 'Who will I be working with?',
     a: 'The people whose names are on the door. You talk to us directly, from the first call to long after launch.',
@@ -22,7 +29,9 @@ const faqs = [
   },
   {
     q: 'Do you work with nonprofits?',
-    a: 'Yes. We care about work that helps people, and we hold every project to the same standard of care, whoever it is for.',
+    a: 'Yes. We offer sliding-scale pricing for nonprofits, and pro bono in special cases—same depth of care.',
+    href: '/nonprofits/',
+    hrefLabel: 'Read how we work with nonprofits',
   },
 ]
 
@@ -101,7 +110,17 @@ export function Faq() {
               itemProp="acceptedAnswer"
               itemType="https://schema.org/Answer"
             >
-              <p itemProp="text">{f.a}</p>
+              <p itemProp="text">
+                {f.a}
+                {f.href ? (
+                  <>
+                    {' '}
+                    <a className="link" href={f.href}>
+                      {f.hrefLabel ?? f.href}
+                    </a>
+                  </>
+                ) : null}
+              </p>
             </div>
           </li>
         ))}
