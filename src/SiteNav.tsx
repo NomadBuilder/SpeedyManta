@@ -11,7 +11,7 @@ export function SiteNav({ page }: { page: Page }) {
         href={home ? '#top' : '/'}
         aria-label={home ? 'Speedy Manta, back to top' : 'Speedy Manta, home'}
       >
-        <img src="/logo-mark-light.png" alt="" width={36} height={39} />
+          <img src="/logo-mark-light.webp" alt="" width={36} height={39} decoding="async" />
         <span className="nav__name">Speedy Manta</span>
       </a>
       <nav className="nav__links" aria-label="Primary">

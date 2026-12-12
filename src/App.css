@@ -530,7 +530,10 @@ h2 {
 .caustics {
   position: absolute;
   inset: 0;
-  background-image: url('/caustics.png');
+  background-image: image-set(
+    url('/caustics.webp') type('image/webp'),
+    url('/caustics.png') type('image/png')
+  );
   mix-blend-mode: soft-light;
   mask-image: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, 0.5) 30%, transparent 48%);
 }
@@ -1279,6 +1282,11 @@ h2 {
     0 30px 80px -30px rgba(0, 10, 20, 0.7),
     0 0 0 1px rgba(168, 236, 255, 0.12);
   background: rgba(2, 12, 20, 0.4);
+}
+
+.dive__frame picture {
+  display: block;
+  width: 100%;
 }
 
 .dive__frame img {

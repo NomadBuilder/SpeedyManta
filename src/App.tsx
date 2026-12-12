@@ -1,6 +1,7 @@
 import './App.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
 import { Engagements, EnquiryForm, Faq, InTheWater, People, ServiceIncludes, Shelf } from './BSections'
+import { Photo } from './Photo'
 import { SiteNav } from './SiteNav'
 
 const EMAIL = 'requests@speedymanta.com'
@@ -46,21 +47,25 @@ const beliefs = [
 const ticker = ['Web Development', 'UX Design', 'Analytics', 'IT Infrastructure']
 
 function Dive({
-  src,
+  base,
   alt,
   w,
   h,
   variant,
   title,
   children,
+  smWidth,
+  smSuffix,
 }: {
-  src: string
+  base: string
   alt: string
   w: number
   h: number
   variant: 'split' | 'wide' | 'deep'
   title: string
   children: React.ReactNode
+  smWidth?: number
+  smSuffix?: string
 }) {
   const text = (
     <div className="dive__text reveal">
@@ -70,7 +75,15 @@ function Dive({
   )
   const frame = (
     <figure className="dive__frame reveal">
-      <img src={src} alt={alt} width={w} height={h} loading="lazy" decoding="async" />
+      <Photo
+        base={base}
+        alt={alt}
+        width={w}
+        height={h}
+        smWidth={smWidth}
+        smSuffix={smSuffix}
+        sizes="(max-width: 720px) 100vw, min(960px, 92vw)"
+      />
     </figure>
   )
   return (
@@ -110,7 +123,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
           <div className="hero__inner">
             <img
               className="hero__logo"
-              src="/logo-wordmark-light.png"
+              src="/logo-wordmark-light.webp"
               alt="Speedy Manta"
               width={353}
               height={433}
@@ -159,9 +172,11 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
 
         <Dive
           variant="split"
-          src="/photos/dive-surface.jpg"
+          base="/photos/dive-surface"
           w={896}
           h={1024}
+          smWidth={538}
+          smSuffix="-sm"
           alt="One of us diving down through bright blue water, sunlight and bubbles streaming above."
           title="We actually go down there."
         >
@@ -192,9 +207,9 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
 
         <Dive
           variant="wide"
-          src="/photos/dive-manta.jpg"
-          w={1600}
-          h={901}
+          base="/photos/dive-manta"
+          w={1598}
+          h={900}
           alt="One of us swimming over a reef while a large dark manta ray glides past."
           title="Fast, graceful, in no hurry to prove it."
         >
@@ -239,7 +254,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
 
         <Dive
           variant="deep"
-          src="/photos/dive-deep.jpg"
+          base="/photos/dive-deep"
           w={1600}
           h={900}
           alt="One of us gliding through dark blue open water, lit from above."

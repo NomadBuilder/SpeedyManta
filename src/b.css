@@ -220,6 +220,10 @@
   background: rgba(2, 12, 20, 0.3);
 }
 
+.person picture {
+  display: block;
+}
+
 .person img {
   flex: 0 0 auto;
   width: 6.5rem;
