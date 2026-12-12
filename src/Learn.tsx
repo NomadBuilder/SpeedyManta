@@ -1,9 +1,13 @@
+import { lazy, Suspense } from 'react'
 import './App.css'
 import './learn.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
-import { LearnGlobe } from './LearnGlobe'
 import { Photo } from './Photo'
 import { SiteNav } from './SiteNav'
+
+const LearnGlobe = lazy(() =>
+  import('./LearnGlobe').then((m) => ({ default: m.LearnGlobe })),
+)
 
 const EMAIL = 'requests@speedymanta.com'
 
@@ -214,7 +218,9 @@ function Learn() {
 
             <div className="world__layout reveal">
               <figure className="globe-wrap">
-                <LearnGlobe />
+                <Suspense fallback={<div className="globe-stage" aria-hidden="true" />}>
+                  <LearnGlobe />
+                </Suspense>
               </figure>
               <aside className="world__aside">
                 <p className="world__aside-copy">
@@ -228,17 +234,6 @@ function Learn() {
             </div>
           </div>
         </section>
-
-        <figure className="learn-shot reveal">
-          <Photo
-            base="/photos/learn-penguins"
-            alt="African penguins on a bright beach with turquoise water and granite rocks."
-            width={1024}
-            height={576}
-            sizes="100vw"
-          />
-          <figcaption>The kind of place that resets what you think is normal.</figcaption>
-        </figure>
 
         <section className="learn-sec" id="people" aria-labelledby="people-title">
           <div className="wrap">
@@ -261,17 +256,6 @@ function Learn() {
           </div>
         </section>
 
-        <figure className="learn-shot reveal">
-          <Photo
-            base="/photos/learn-cliff"
-            alt="One of us sitting on a rock ledge high above a blue coastal bay and green mountainside."
-            width={1600}
-            height={900}
-            sizes="100vw"
-          />
-          <figcaption>Quiet enough to notice what matters.</figcaption>
-        </figure>
-
         <section className="learn-sec" id="events" aria-labelledby="events-title">
           <div className="wrap">
             <Band m={2800} label="Still descending" note="The industry, in person." />
@@ -292,17 +276,6 @@ function Learn() {
             </ul>
           </div>
         </section>
-
-        <figure className="learn-shot reveal">
-          <Photo
-            base="/photos/learn-safari"
-            alt="Riding on horseback past giraffes under tall trees on a bright African plain."
-            width={1024}
-            height={576}
-            sizes="100vw"
-          />
-          <figcaption>Far from the laptop—still paying attention.</figcaption>
-        </figure>
 
         <section className="beyond" id="beyond" aria-labelledby="beyond-title">
           <div className="wrap">
