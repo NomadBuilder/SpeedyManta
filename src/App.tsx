@@ -24,6 +24,10 @@ const services = [
     title: 'IT Infrastructure',
     copy: 'Hosting, cloud, security and the systems underneath it all, set up to stay quick, stable and easy to look after.',
   },
+  {
+    title: 'Cybersecurity',
+    copy: 'Hardening, reviews and practical defences so your sites and systems stay protected without slowing the work down.',
+  },
 ]
 
 const steps = [
@@ -39,7 +43,7 @@ const beliefs = [
   { title: 'Move with intent', copy: 'Speed is what depth buys you. We decide carefully so we can build quickly.' },
 ]
 
-const ticker = ['Web Development', 'UX Design', 'Analytics', 'IT Infrastructure']
+const ticker = ['Web Development', 'UX Design', 'Analytics', 'IT Infrastructure', 'Cybersecurity']
 
 function Dive({
   base,
@@ -193,7 +197,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
           <div className="wrap">
             <Band m={50} label="Sunlight zone" note="Plenty of light. Easy to move fast up here." />
             <div className="head reveal">
-              <h2 id="services-title">Four things, done with care.</h2>
+              <h2 id="services-title">Five things, done with care.</h2>
             </div>
             <ol className="rows">
               {services.map((s, i) => (
