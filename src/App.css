@@ -1092,7 +1092,7 @@ h2 {
 .contact {
   position: relative;
   background: radial-gradient(60% 55% at 80% 55%, rgba(243, 236, 221, 0.12), transparent 70%);
-  padding: clamp(5rem, 11vw, 9rem) 0 calc(clamp(5rem, 10vw, 8rem) + 36svh);
+  padding: clamp(4.5rem, 9vw, 7rem) 0 clamp(3.5rem, 7vw, 5.5rem);
   overflow: hidden;
 }
 
