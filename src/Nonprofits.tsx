@@ -16,38 +16,38 @@ const why = [
     copy: 'We spend time in the water and on the road. We have seen what is fragile. Digital work should not ignore the places and climates it depends on—or the organisations trying to protect them.',
   },
   {
-    title: 'Same depth, fairer math',
-    copy: 'Nonprofits should not get a thinner process. You get the same careful thinking we bring to every project. The price is what flexes—not the care.',
+    title: 'Quality aimed at good',
+    copy: 'We could chase any brief. We choose nonprofits, healthcare, and social good because depth and care matter most when the outcome is someone else’s wellbeing.',
   },
 ]
 
 const how = [
   {
-    title: 'Sliding scale',
-    copy: 'We look at your budget, your stage, and what the work needs to do. Then we price so the project can actually ship—without pretending every organisation has the same runway.',
+    title: 'Mission fit first',
+    copy: 'If the work is not nonprofit, healthcare, or clear social good, we are probably not the right studio. We would rather say so early than stretch a partnership that does not fit.',
+  },
+  {
+    title: 'Sliding scale for nonprofits',
+    copy: 'For nonprofits we look at budget, stage, and what the work needs to do—then price so the project can actually ship, without pretending every organisation has the same runway.',
   },
   {
     title: 'Pro bono, for special cases',
     copy: 'Sometimes the right answer is to do the work for free. We keep that rare on purpose: when the mission is clear, the need is real, and we can give it the same attention as paid work.',
   },
-  {
-    title: 'Honest fit first',
-    copy: 'If we are not the right studio, we will say so. Better a clear no than a half-built site that drains a small team.',
-  },
 ]
 
 const fit = [
   {
-    title: 'Mission-led organisations',
-    copy: 'Charities, NGOs, community groups, and environmental efforts that need a site, product, or systems that people can actually use.',
+    title: 'Nonprofits and NGOs',
+    copy: 'Charities, community groups, and field organisations that need a site, product, or systems people can actually use.',
   },
   {
-    title: 'Work that has to travel',
-    copy: 'Teams spanning time zones, languages, or low-bandwidth contexts—where clarity and care matter more than polish for its own sake.',
+    title: 'Healthcare',
+    copy: 'Clinics, research groups, and health teams where clarity, trust, and careful systems are not optional.',
   },
   {
-    title: 'Partners who stay',
-    copy: 'We prefer relationships over one-off handoffs. Launch is when the real work of keeping things healthy begins.',
+    title: 'Social and environmental good',
+    copy: 'Organisations protecting people, places, and climates—work that has to hold up under real constraints, not slide-deck ones.',
   },
 ]
 
@@ -76,20 +76,20 @@ function Nonprofits() {
           </div>
           <div className="wrap nphero__copy">
             <h1 id="nphero-title">
-              For nonprofits.
+              Mission-led work.
               <br />
-              <em>Sliding scale. Real care.</em>
+              <em>That is who we build for.</em>
             </h1>
             <p className="nphero__lede">
-              We believe organisations that look after people and places should not have to choose between a thoughtful
-              digital partner and a budget they can survive. We work on a sliding scale—and, in special cases, pro bono.
+              Speedy Manta partners with nonprofits, healthcare teams, and organisations doing social good. Same careful
+              process. For nonprofits, sliding-scale pricing—and, in special cases, pro bono.
             </p>
             <div className="hero__actions">
               <a className="btn btn--glow" href="/#contact">
                 Tell us what you are building
               </a>
               <a className="btn btn--outline" href="#how">
-                How pricing works
+                How we work with you
               </a>
             </div>
           </div>
@@ -97,7 +97,7 @@ function Nonprofits() {
 
         <section className="np-why" id="why" aria-labelledby="np-why-title">
           <div className="wrap">
-            <Band m={80} label="Sunlight zone" note="Why this matters to us, not as a programme." />
+            <Band m={80} label="Sunlight zone" note="Why this is the studio, not a side project." />
             <div className="np-split">
               <h2 id="np-why-title" className="reveal">
                 We have seen what good work holds up.
@@ -105,7 +105,7 @@ function Nonprofits() {
               <p className="np-lede reveal">
                 Travelling and working across Africa and Asia left us with a simple conviction: when a mission is doing
                 hard, necessary work on the ground, the web should help—not drain the people running it. That includes
-                environmental work. The ocean taught us to notice what needs protecting.
+                healthcare and environmental work. The ocean taught us to notice what needs protecting.
               </p>
             </div>
             <ul className="np-grid">
@@ -131,14 +131,15 @@ function Nonprofits() {
 
         <section className="np-how" id="how" aria-labelledby="np-how-title">
           <div className="wrap">
-            <Band m={600} label="Twilight" note="How we make room without cutting corners." />
+            <Band m={600} label="Twilight" note="Fit first. Then fair terms." />
             <div className="np-split">
               <h2 id="np-how-title" className="reveal">
-                Sliding scale. Pro bono when it must be.
+                Who we take on—and how we price.
               </h2>
               <p className="np-lede reveal">
-                There is no public rate card that pretends every nonprofit is the same. We talk, we listen, and we find a
-                number—or none—that lets the work be done properly.
+                Our differentiator is simple: we care about social good and we will not trade quality away to prove it.
+                Healthcare and mission-led commercial work sit alongside nonprofits; sliding scale and pro bono are how
+                we make room when the budget is the constraint.
               </p>
             </div>
             <ol className="np-steps">
@@ -162,7 +163,7 @@ function Nonprofits() {
               </h2>
               <p className="np-lede reveal">
                 Websites, UX, analytics, infrastructure, cybersecurity—the same services, held to the same standard. The
-                difference is how we price the partnership.
+                filter is who the work is for.
               </p>
             </div>
             <ul className="np-grid">
@@ -182,8 +183,8 @@ function Nonprofits() {
             <div className="np-end__panel reveal">
               <h2 id="np-end-title">Tell us what you are trying to make happen.</h2>
               <p>
-                Mention that you are a nonprofit when you reach out. Share the mission, the constraint, and what good
-                would look like in a year. We reply personally—usually within a couple of days.
+                Share the mission, the constraint, and what good would look like in a year. If you are a nonprofit,
+                mention that—we will talk sliding scale. We reply personally, usually within a couple of days.
               </p>
               <div className="hero__actions">
                 <a className="btn btn--glow" href="/#contact">
@@ -208,7 +209,7 @@ function Nonprofits() {
             <a href="/#services">Services</a>
             <a href="/process/">Process</a>
             <a href="/learn/">Why us</a>
-            <a href="/nonprofits/">Nonprofits</a>
+            <a href="/nonprofits/">Mission-led</a>
             <a href="/#faq">FAQ</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <p>&copy; {new Date().getFullYear()} Speedy Manta</p>

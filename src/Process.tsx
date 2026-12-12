@@ -414,9 +414,9 @@ function Process() {
               <em>Then a calm way back up.</em>
             </h1>
             <p className="phero__lede">
-              Every project we take on follows the same path, the way a dive does. We descend slowly and deliberately
-              through the thinking, spend our bottom time building, and come back up carefully, with everything checked.
-              Here is how we think through each step.
+              Every project we take on—with nonprofits, healthcare, and social-good teams—follows the same path, the way
+              a dive does. We descend slowly and deliberately through the thinking, spend our bottom time building, and
+              come back up carefully, with everything checked.
             </p>
             <div className="hero__actions">
               <a className="btn btn--glow" href="/#contact">
@@ -537,12 +537,12 @@ function Process() {
                 Start a project
                 <span aria-hidden="true">&rarr;</span>
               </a>
-              <a className="btn btn--outline" href={`mailto:${EMAIL}`}>
-                Email us
+              <a className="btn btn--outline" href="/nonprofits/">
+                Who we work with
               </a>
             </div>
             <p className="pend__note reveal">
-              We reply personally.
+              We partner with nonprofits, healthcare, and social good. We reply personally.
             </p>
           </div>
         </section>
@@ -558,7 +558,7 @@ function Process() {
             <a href="/#services">Services</a>
             <a href="/process/">Process</a>
             <a href="/learn/">Why us</a>
-            <a href="/nonprofits/">Nonprofits</a>
+            <a href="/nonprofits/">Mission-led</a>
             <a href="/#faq">FAQ</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <p>&copy; {new Date().getFullYear()} Speedy Manta</p>
