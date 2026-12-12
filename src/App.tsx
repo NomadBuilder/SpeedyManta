@@ -7,12 +7,6 @@ import { SiteNav } from './SiteNav'
 
 const EMAIL = 'requests@speedymanta.com'
 
-const CALL_HREF =
-  `mailto:${EMAIL}?subject=${encodeURIComponent('20-minute intro call')}` +
-  `&body=${encodeURIComponent(
-    "Hi Speedy Manta,\n\nI'd like to book a 20-minute intro call.\n\nWhat I'm trying to make happen:\n\nWhere I'm based / best times:\n\nThanks,\n",
-  )}`
-
 const services = [
   {
     title: 'Web Development',
@@ -329,10 +323,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
               {EMAIL}
             </a>
             <p className="contact__note reveal">Tell us what you are trying to make happen. We reply personally.</p>
-            <a className="btn btn--outline contact__call reveal" href={CALL_HREF}>
-              Or book a 20-minute intro call
-              <span aria-hidden="true">&rarr;</span>
-            </a>
             <EnquiryForm />
           </div>
         </section>

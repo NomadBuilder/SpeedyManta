@@ -18,12 +18,6 @@ import { SiteNav } from './SiteNav'
 
 const EMAIL = 'requests@speedymanta.com'
 
-const CALL_HREF =
-  `mailto:${EMAIL}?subject=${encodeURIComponent('20-minute intro call')}` +
-  `&body=${encodeURIComponent(
-    "Hi Speedy Manta,\n\nI'd like to book a 20-minute intro call.\n\nWhat I'm trying to make happen:\n\nWhere I'm based / best times:\n\nThanks,\n",
-  )}`
-
 type Stage = {
   id: string
   n: number
@@ -323,7 +317,7 @@ const callSteps = [
 ]
 
 const starts = [
-  { n: 'Step 0', t: 'Intro call', c: '20 minutes. We listen, you decide if we are worth a second conversation.' },
+  { n: 'Step 0', t: 'Send a note', c: 'Tell us what you are trying to make happen. We listen, then decide together if we are a fit.' },
   { n: 'Step 1', t: 'Discovery sprint', c: 'A scoped first engagement, so you can see how we think before committing to a build.' },
   { n: 'Then', t: 'Decide together', c: 'You leave with a report and a clear recommendation, whatever you decide next.' },
 ]
@@ -425,8 +419,8 @@ function Process() {
               Here is how we think through each step.
             </p>
             <div className="hero__actions">
-              <a className="btn btn--glow" href={CALL_HREF}>
-                Book a 20-minute intro call
+              <a className="btn btn--glow" href="/#contact">
+                Start a project
                 <span aria-hidden="true">&rarr;</span>
               </a>
               <a className="btn btn--outline" href="#diligence">
@@ -489,23 +483,23 @@ function Process() {
           <StageSection key={s.id} s={s} />
         ))}
 
-        <section className="intro" id="intro-call" aria-labelledby="intro-title">
+        <section className="intro" id="intro" aria-labelledby="intro-title">
           <div className="wrap">
             <Band m={300} label="Heading back up" note="You can see the light from here. This is where it starts." />
             <div className="intro__grid">
               <div className="reveal">
-                <h2 id="intro-title">Start with a 20-minute call.</h2>
+                <h2 id="intro-title">Start with a short note.</h2>
                 <p className="intro__lede">
-                  The best way to find out whether we are right for each other is to talk. It is short, and you do not
-                  need to prepare anything.
+                  The best way to find out whether we are right for each other is to tell us what you are trying to make
+                  happen. You do not need a brief or a pitch deck.
                 </p>
-                <a className="btn btn--glow intro__cta" href={CALL_HREF}>
-                  Book a 20-minute intro call
+                <a className="btn btn--glow intro__cta" href="/#contact">
+                  Start a project
                   <span aria-hidden="true">&rarr;</span>
                 </a>
                 <p className="intro__small">
-                  Opens an email to <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. We reply personally and suggest a time that
-                  works for both of us, wherever in the world we are.
+                  That opens the enquiry form on our homepage, or write to{' '}
+                  <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. We reply personally.
                 </p>
               </div>
               <ol className="callsteps">
@@ -539,16 +533,16 @@ function Process() {
               Something worth going deep on?
             </h2>
             <div className="pend__actions reveal">
-              <a className="btn btn--glow" href={CALL_HREF}>
-                Book a 20-minute intro call
+              <a className="btn btn--glow" href="/#contact">
+                Start a project
                 <span aria-hidden="true">&rarr;</span>
               </a>
-              <a className="btn btn--outline" href="/#contact">
-                Send an enquiry
+              <a className="btn btn--outline" href={`mailto:${EMAIL}`}>
+                Email us
               </a>
             </div>
             <p className="pend__note reveal">
-              Or write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. We reply personally.
+              We reply personally.
             </p>
           </div>
         </section>
