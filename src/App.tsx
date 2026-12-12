@@ -277,7 +277,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
               </div>
               <div className="studio__text reveal">
                 <p>
-                  Kiera Dube and Aazir Munir run Speedy Manta together, and have
+                  Kiera Dubé and Aazir Munir run Speedy Manta together, and have
                   spent years working while travelling the world. It has taught
                   us to communicate clearly across time zones, to adapt quickly,
                   and to pay close attention to what is in front of us.
