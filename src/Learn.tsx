@@ -2,6 +2,7 @@ import './App.css'
 import './learn.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
 import { LearnGlobe } from './LearnGlobe'
+import { Photo } from './Photo'
 import { SiteNav } from './SiteNav'
 
 const EMAIL = 'requests@speedymanta.com'
@@ -78,13 +79,13 @@ function Learn() {
       <main id="main">
         <section className="lhero" id="top" aria-labelledby="lhero-title">
           <div className="lhero__media" aria-hidden="true">
-            <img
-              src="/photos/learn-coast.jpg"
+            <Photo
+              base="/photos/learn-coast"
               alt=""
               width={1024}
               height={576}
-              fetchPriority="high"
-              decoding="async"
+              sizes="100vw"
+              priority
             />
             <div className="lhero__veil" />
           </div>
@@ -190,13 +191,12 @@ function Learn() {
         </section>
 
         <figure className="learn-shot reveal">
-          <img
-            src="/photos/learn-trail.jpg"
+          <Photo
+            base="/photos/learn-trail"
             alt="One of us walking a mountain boardwalk through open valley and snowy peaks."
             width={1024}
             height={576}
-            loading="lazy"
-            decoding="async"
+            sizes="100vw"
           />
           <figcaption>Out on the road—the same attention we bring back to the work.</figcaption>
         </figure>
@@ -230,13 +230,12 @@ function Learn() {
         </section>
 
         <figure className="learn-shot reveal">
-          <img
-            src="/photos/learn-penguins.jpg"
+          <Photo
+            base="/photos/learn-penguins"
             alt="African penguins on a bright beach with turquoise water and granite rocks."
             width={1024}
             height={576}
-            loading="lazy"
-            decoding="async"
+            sizes="100vw"
           />
           <figcaption>The kind of place that resets what you think is normal.</figcaption>
         </figure>
@@ -262,14 +261,13 @@ function Learn() {
           </div>
         </section>
 
-        <figure className="learn-shot learn-shot--tall reveal">
-          <img
-            src="/photos/learn-cliff.jpg"
+        <figure className="learn-shot reveal">
+          <Photo
+            base="/photos/learn-cliff"
             alt="One of us sitting on a rock ledge high above a blue coastal bay and green mountainside."
-            width={1514}
-            height={2018}
-            loading="lazy"
-            decoding="async"
+            width={1600}
+            height={900}
+            sizes="100vw"
           />
           <figcaption>Quiet enough to notice what matters.</figcaption>
         </figure>
@@ -294,6 +292,17 @@ function Learn() {
             </ul>
           </div>
         </section>
+
+        <figure className="learn-shot reveal">
+          <Photo
+            base="/photos/learn-safari"
+            alt="Riding on horseback past giraffes under tall trees on a bright African plain."
+            width={1024}
+            height={576}
+            sizes="100vw"
+          />
+          <figcaption>Far from the laptop—still paying attention.</figcaption>
+        </figure>
 
         <section className="beyond" id="beyond" aria-labelledby="beyond-title">
           <div className="wrap">

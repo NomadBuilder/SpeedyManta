@@ -191,14 +191,20 @@ export function People() {
   return (
     <ul className="people">
       <li className="person reveal">
-        <img src="/people/kiera.jpg" alt="Portrait of Kiera Dube" width={400} height={400} loading="lazy" />
+        <picture>
+          <source type="image/webp" srcSet="/people/kiera.webp" />
+          <img src="/people/kiera.jpg" alt="Portrait of Kiera Dube" width={400} height={400} loading="lazy" decoding="async" />
+        </picture>
         <div>
           <h3>Kiera Dube</h3>
           <p>A thoughtful UX designer and researcher, with experience working with Fortune 500 companies and start-ups.</p>
         </div>
       </li>
       <li className="person reveal" style={{ transitionDelay: '90ms' }}>
-        <img src="/people/aazir.jpg" alt="Portrait of Aazir Munir" width={200} height={200} loading="lazy" />
+        <picture>
+          <source type="image/webp" srcSet="/people/aazir.webp" />
+          <img src="/people/aazir.jpg" alt="Portrait of Aazir Munir" width={200} height={200} loading="lazy" decoding="async" />
+        </picture>
         <div>
           <h3>Aazir Munir</h3>
           <p>
