@@ -7,12 +7,6 @@ import { SiteNav } from './SiteNav'
 
 const EMAIL = 'requests@speedymanta.com'
 
-const CALL_HREF =
-  `mailto:${EMAIL}?subject=${encodeURIComponent('20-minute intro call')}` +
-  `&body=${encodeURIComponent(
-    "Hi Speedy Manta,\n\nI'd like to book a 20-minute intro call.\n\nWhat I'm trying to make happen:\n\nWhere I'm based / best times:\n\nThanks,\n",
-  )}`
-
 const reading = [
   {
     title: 'Longer attention',
@@ -104,8 +98,8 @@ function Learn() {
               <a className="btn btn--glow" href="#world">
                 See where we have been
               </a>
-              <a className="btn btn--outline" href={CALL_HREF}>
-                Book a 20-minute intro call
+              <a className="btn btn--outline" href="/#contact">
+                Start a project
               </a>
             </div>
           </div>
@@ -308,8 +302,8 @@ function Learn() {
                 way. That is the difference we bring into every Speedy Manta project.
               </p>
               <div className="hero__actions">
-                <a className="btn btn--glow" href={CALL_HREF}>
-                  Book a 20-minute intro call
+                <a className="btn btn--glow" href="/#contact">
+                  Start a project
                 </a>
                 <a className="btn btn--outline" href="/process/">
                   See how we work
