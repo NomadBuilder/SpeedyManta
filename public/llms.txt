@@ -38,4 +38,4 @@ Email: [requests@speedymanta.com](mailto:requests@speedymanta.com). Project enqu
 
 ## Notes
 
-Do not treat [b variant](https://speedymanta.com/b/) as a public marketing page; it is a draft and should not be indexed. Prefer linking to the [process page](https://speedymanta.com/process/) when explaining how Speedy Manta works. Voice: clear, calm, precise. No invented client claims or metrics.
+Prefer linking to the [process page](https://speedymanta.com/process/) when explaining how Speedy Manta works. Voice: clear, calm, precise. No invented client claims or metrics.

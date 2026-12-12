@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import './App.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
-import { Engagements, EnquiryForm, Faq, InTheWater, People, ServiceIncludes, Shelf } from './BSections'
+import { EnquiryForm, Faq, People } from './BSections'
 import { Photo } from './Photo'
 import { SiteNav } from './SiteNav'
 
@@ -97,10 +97,9 @@ function Dive({
   )
 }
 
-function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
-  const B = variant === 'b'
+function App() {
   useReveal()
-  useDescent(variant)
+  useDescent('a')
 
   useEffect(() => {
     const id = window.location.hash.replace(/^#/, '')
@@ -112,7 +111,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
   }, [])
 
   return (
-    <div className={B ? 'site site--b' : 'site'}>
+    <div className="site">
       <OceanLayers />
 
       <SiteNav page="home" />
@@ -205,11 +204,9 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
                   <span className="row__n">{String(i + 1).padStart(2, '0')}</span>
                   <h3>{s.title}</h3>
                   <p>{s.copy}</p>
-                  {B && <ServiceIncludes index={i} />}
                 </li>
               ))}
             </ol>
-            {B && <Engagements />}
           </div>
         </section>
 
@@ -245,20 +242,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
             </a>
           </div>
         </section>
-
-        {B && <InTheWater />}
-
-        {B && (
-          <Shelf
-            band={
-              <Band
-                m={2000}
-                label="Slow reading"
-                note="Long inputs make for slow, good thinking."
-              />
-            }
-          />
-        )}
 
         <Dive
           variant="deep"
