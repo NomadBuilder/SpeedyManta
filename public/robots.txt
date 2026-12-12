@@ -1,8 +1,6 @@
 # Speedy Manta — https://speedymanta.com/
 User-agent: *
 Allow: /
-Disallow: /b/
-Disallow: /b
 
 # Allow major search and answer-engine crawlers
 User-agent: Googlebot

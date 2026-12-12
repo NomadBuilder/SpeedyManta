@@ -1003,7 +1003,7 @@ h2 {
   margin: 0;
 }
 
-.faq .engage__title {
+.faq__title {
   margin: 0.35rem 0 0;
   font-size: clamp(1.6rem, 3.2vw, 2.4rem);
   font-weight: 700;

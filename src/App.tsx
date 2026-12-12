@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import './App.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
-import { Engagements, EnquiryForm, Faq, InTheWater, People, ServiceIncludes, Shelf } from './BSections'
+import { EnquiryForm, Faq, People } from './BSections'
 import { Photo } from './Photo'
 import { SiteNav } from './SiteNav'
 
@@ -24,6 +24,10 @@ const services = [
     title: 'IT Infrastructure',
     copy: 'Hosting, cloud, security and the systems underneath it all, set up to stay quick, stable and easy to look after.',
   },
+  {
+    title: 'Cybersecurity',
+    copy: 'Hardening, reviews and practical defences so your sites and systems stay protected without slowing the work down.',
+  },
 ]
 
 const steps = [
@@ -39,7 +43,7 @@ const beliefs = [
   { title: 'Move with intent', copy: 'Speed is what depth buys you. We decide carefully so we can build quickly.' },
 ]
 
-const ticker = ['Web Development', 'UX Design', 'Analytics', 'IT Infrastructure']
+const ticker = ['Web Development', 'UX Design', 'Analytics', 'IT Infrastructure', 'Cybersecurity']
 
 function Dive({
   base,
@@ -93,10 +97,9 @@ function Dive({
   )
 }
 
-function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
-  const B = variant === 'b'
+function App() {
   useReveal()
-  useDescent(variant)
+  useDescent('a')
 
   useEffect(() => {
     const id = window.location.hash.replace(/^#/, '')
@@ -108,7 +111,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
   }, [])
 
   return (
-    <div className={B ? 'site site--b' : 'site'}>
+    <div className="site">
       <OceanLayers />
 
       <SiteNav page="home" />
@@ -193,7 +196,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
           <div className="wrap">
             <Band m={50} label="Sunlight zone" note="Plenty of light. Easy to move fast up here." />
             <div className="head reveal">
-              <h2 id="services-title">Four things, done with care.</h2>
+              <h2 id="services-title">Five things, done with care.</h2>
             </div>
             <ol className="rows">
               {services.map((s, i) => (
@@ -201,11 +204,9 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
                   <span className="row__n">{String(i + 1).padStart(2, '0')}</span>
                   <h3>{s.title}</h3>
                   <p>{s.copy}</p>
-                  {B && <ServiceIncludes index={i} />}
                 </li>
               ))}
             </ol>
-            {B && <Engagements />}
           </div>
         </section>
 
@@ -241,20 +242,6 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
             </a>
           </div>
         </section>
-
-        {B && <InTheWater />}
-
-        {B && (
-          <Shelf
-            band={
-              <Band
-                m={2000}
-                label="Slow reading"
-                note="Long inputs make for slow, good thinking."
-              />
-            }
-          />
-        )}
 
         <Dive
           variant="deep"

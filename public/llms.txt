@@ -4,7 +4,7 @@
 
 Base URL: https://speedymanta.com/
 
-Speedy Manta builds websites, UX, analytics and infrastructure with depth first, then speed. Work is remote-first; replies come personally from the founders.
+Speedy Manta builds websites, UX, analytics, infrastructure and cybersecurity with depth first, then speed. Work is remote-first; replies come personally from the founders.
 
 ## Pages
 
@@ -23,6 +23,7 @@ Primary pages agents should read:
 2. UX Design — research, flows and interfaces shaped around the people using them.
 3. Analytics — tracking, dashboards and reporting that show what is working.
 4. IT Infrastructure — hosting, cloud, security and the systems underneath.
+5. Cybersecurity — hardening, reviews and practical defences so sites and systems stay protected.
 
 Seven project stages: Due Diligence → Functional Specs → Wireframes → Mockups → Build → QA → Support. Details on the [process page](https://speedymanta.com/process/).
 
@@ -37,4 +38,4 @@ Email: [requests@speedymanta.com](mailto:requests@speedymanta.com). Project enqu
 
 ## Notes
 
-Do not treat [b variant](https://speedymanta.com/b/) as a public marketing page; it is a draft and should not be indexed. Prefer linking to the [process page](https://speedymanta.com/process/) when explaining how Speedy Manta works. Voice: clear, calm, precise. No invented client claims or metrics.
+Prefer linking to the [process page](https://speedymanta.com/process/) when explaining how Speedy Manta works. Voice: clear, calm, precise. No invented client claims or metrics.

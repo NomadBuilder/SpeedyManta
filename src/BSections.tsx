@@ -3,41 +3,6 @@ import './b.css'
 
 const EMAIL = 'requests@speedymanta.com'
 
-export const serviceDetails: string[][] = [
-  ['Marketing sites and content platforms', 'Web apps and internal dashboards', 'Accessibility and performance', 'CMS setup and a clean handover'],
-  ['Research and interviews', 'Flows, wireframes and prototypes', 'Design systems', 'Usability testing'],
-  ['Tracking plans and setup', 'Dashboards and reporting', 'Experiment design', 'Privacy-aware measurement'],
-  ['Hosting and cloud setup', 'Security and backups', 'Monitoring and uptime', 'Migrations without drama'],
-]
-
-const engagements = [
-  {
-    title: 'Discovery sprint',
-    copy: 'A short, focused dive to understand the problem, the people and a sensible first scope. You leave with a clear plan whether or not we build it.',
-  },
-  {
-    title: 'Project build',
-    copy: 'A defined piece of work, built in short loops with you in the room. Working software early, then sharpened.',
-  },
-  {
-    title: 'Ongoing partnership',
-    copy: 'A steady rhythm of improvements, measurement and care after launch, so the work keeps getting better.',
-  },
-]
-
-const water = [
-  { title: 'Surfing', copy: 'Reading a wave before you commit. Patience, then a burst of speed.' },
-  { title: 'Kitesurfing', copy: 'Wind, timing and constant small corrections. Fast only works when it is controlled.' },
-  { title: 'Free diving', copy: 'Slow breath, calm under pressure, nothing to do but pay attention.' },
-  { title: 'Whales and dolphins', copy: 'Humpbacks, blue whales and dolphins. A good reminder of how small the problem in front of us usually is.' },
-]
-
-const reading = [
-  { title: 'Longer attention', copy: 'A book asks for hours, not seconds. That habit is the same one a hard problem needs.' },
-  { title: 'Better questions', copy: 'The more we read, the faster we spot what is really being asked underneath the brief.' },
-  { title: 'Borrowed experience', copy: 'Other people spent years learning things. We get to start from there.' },
-]
-
 const faqs = [
   {
     q: 'Who will I be working with?',
@@ -60,132 +25,6 @@ const faqs = [
     a: 'Yes. We care about work that helps people, and we hold every project to the same standard of care, whoever it is for.',
   },
 ]
-
-const rnd = (i: number, k: number) => {
-  const x = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453
-  return x - Math.floor(x)
-}
-
-const spines = Array.from({ length: 100 }, (_, i) => ({
-  h: 58 + Math.round(rnd(i, 1) * 40),
-  w: 7 + Math.round(rnd(i, 2) * 8),
-  hue: 165 + Math.round(rnd(i, 3) * 75),
-  l: 26 + Math.round(rnd(i, 4) * 28),
-}))
-
-export function ServiceIncludes({ index }: { index: number }) {
-  return (
-    <ul className="includes">
-      {serviceDetails[index].map((t) => (
-        <li key={t}>{t}</li>
-      ))}
-    </ul>
-  )
-}
-
-export function Engagements() {
-  return (
-    <div className="engage">
-      <div className="head reveal">
-        <h3 className="engage__title">Start small, or go deep.</h3>
-      </div>
-      <ol className="engage__grid">
-        {engagements.map((e, i) => (
-          <li className="reveal" key={e.title} style={{ transitionDelay: `${i * 90}ms` }}>
-            <span className="engage__n">{String(i + 1).padStart(2, '0')}</span>
-            <h4>{e.title}</h4>
-            <p>{e.copy}</p>
-          </li>
-        ))}
-      </ol>
-    </div>
-  )
-}
-
-export function InTheWater() {
-  return (
-    <section className="water-life" id="water" aria-labelledby="water-title">
-      <div className="wrap">
-        <div className="head reveal">
-          <h2 id="water-title">The ocean is where we recharge and think.</h2>
-        </div>
-        <ul className="activities">
-          {water.map((a, i) => (
-            <li className="reveal" key={a.title} style={{ transitionDelay: `${i * 80}ms` }}>
-              <h3>{a.title}</h3>
-              <p>{a.copy}</p>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )
-}
-
-export function Shelf({ band }: { band: React.ReactNode }) {
-  return (
-    <section className="shelf" id="shelf" aria-labelledby="shelf-title">
-      <div className="wrap">
-        {band}
-        <div className="shelf__head">
-          <div className="reveal">
-            <h2 id="shelf-title">We read a lot.</h2>
-          </div>
-          <div className="shelf__text reveal">
-            <p>
-              Between us we get through about a hundred books a year. It shows up in how we
-              ask questions, and in how long we are willing to stay with one.
-            </p>
-            <p className="shelf__goodreads">
-              <a
-                className="link"
-                href="https://www.goodreads.com/user/show/14018739-aazir"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Aazir on Goodreads ↗
-              </a>
-              <span aria-hidden="true"> · </span>
-              <a
-                className="link"
-                href="https://www.goodreads.com/user/show/64133797-kie"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Kiera on Goodreads ↗
-              </a>
-            </p>
-          </div>
-        </div>
-
-        <div className="spines reveal" aria-hidden="true">
-          {spines.map((s, i) => (
-            <i
-              key={i}
-              style={{
-                height: `${s.h}%`,
-                width: s.w,
-                background: `hsl(${s.hue} 45% ${s.l}%)`,
-              }}
-            />
-          ))}
-        </div>
-        <p className="spines__cap reveal">
-          <strong>≈100</strong> books a year, between us
-        </p>
-
-        <ul className="reading">
-          {reading.map((r, i) => (
-            <li className="reveal" key={r.title} style={{ transitionDelay: `${i * 90}ms` }}>
-              <h3>{r.title}</h3>
-              <p>{r.copy}</p>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )
-}
 
 export function People() {
   return (
@@ -238,7 +77,7 @@ export function Faq() {
   return (
     <section className="faq" id="faq" aria-labelledby="faq-title">
       <div className="head reveal">
-        <h2 id="faq-title" className="engage__title">
+        <h2 id="faq-title" className="faq__title">
           Questions we get asked.
         </h2>
       </div>
