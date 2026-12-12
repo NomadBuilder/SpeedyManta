@@ -316,7 +316,10 @@ function Learn() {
 
       <footer className="foot">
         <div className="wrap foot__inner">
-          <p className="foot__name">Speedy Manta</p>
+          <div className="foot__brand">
+            <p className="foot__name">Speedy Manta</p>
+            <p className="foot__give">5% of profits to causes that keep people and places whole.</p>
+          </div>
           <div className="foot__meta">
             <a href="/#services">Services</a>
             <a href="/process/">Process</a>
