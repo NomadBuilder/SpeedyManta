@@ -285,9 +285,6 @@ function App() {
                   We give 5% of profits to causes that keep people and places
                   whole—and we keep our client list pointed the same way.
                 </p>
-                <a className="link" href="https://aazirmunir.com" target="_blank" rel="noreferrer">
-                  More from Aazir at aazirmunir.com ↗
-                </a>
               </div>
             </div>
 
