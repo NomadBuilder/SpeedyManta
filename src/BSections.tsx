@@ -69,12 +69,7 @@ export function People() {
         </picture>
         <div>
           <h3>Aazir Munir</h3>
-          <p>
-            Products and AI tools, from a background in physics and philosophy.{' '}
-            <a className="link" href="https://aazirmunir.com" target="_blank" rel="noreferrer">
-              aazirmunir.com ↗
-            </a>
-          </p>
+          <p>Products and AI tools, from a background in physics and philosophy.</p>
         </div>
       </li>
     </ul>
