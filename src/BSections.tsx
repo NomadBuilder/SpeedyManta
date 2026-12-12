@@ -8,6 +8,7 @@ export const serviceDetails: string[][] = [
   ['Research and interviews', 'Flows, wireframes and prototypes', 'Design systems', 'Usability testing'],
   ['Tracking plans and setup', 'Dashboards and reporting', 'Experiment design', 'Privacy-aware measurement'],
   ['Hosting and cloud setup', 'Security and backups', 'Monitoring and uptime', 'Migrations without drama'],
+  ['Security reviews', 'Hardening and secure defaults', 'Access and dependency hygiene', 'Monitoring that catches trouble early'],
 ]
 
 const engagements = [
