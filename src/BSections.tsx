@@ -193,22 +193,36 @@ export function People() {
       <li className="person reveal">
         <picture>
           <source type="image/webp" srcSet="/people/kiera.webp" />
-          <img src="/people/kiera.jpg" alt="Portrait of Kiera Dube" width={400} height={400} loading="lazy" decoding="async" />
+          <img
+            src="/people/kiera.jpg"
+            alt="Portrait of Kiera Dube"
+            width={800}
+            height={800}
+            loading="lazy"
+            decoding="async"
+          />
         </picture>
         <div>
           <h3>Kiera Dube</h3>
-          <p>A thoughtful UX designer and researcher, with experience working with Fortune 500 companies and start-ups.</p>
+          <p>UX designer and researcher — Fortune 500 companies and start-ups.</p>
         </div>
       </li>
       <li className="person reveal" style={{ transitionDelay: '90ms' }}>
         <picture>
           <source type="image/webp" srcSet="/people/aazir.webp" />
-          <img src="/people/aazir.jpg" alt="Portrait of Aazir Munir" width={200} height={200} loading="lazy" decoding="async" />
+          <img
+            src="/people/aazir.jpg"
+            alt="Portrait of Aazir Munir"
+            width={800}
+            height={800}
+            loading="lazy"
+            decoding="async"
+          />
         </picture>
         <div>
           <h3>Aazir Munir</h3>
           <p>
-            Physics and philosophy, then years building digital products and AI-powered tools.{' '}
+            Products and AI tools, from a background in physics and philosophy.{' '}
             <a className="link" href="https://aazirmunir.com" target="_blank" rel="noreferrer">
               aazirmunir.com ↗
             </a>
