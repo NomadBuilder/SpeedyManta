@@ -12,7 +12,7 @@ Primary pages agents should read:
 
 - [Home](https://speedymanta.com/): studio overview, services, FAQ and contact
 - [Process](https://speedymanta.com/process/): how projects run from diligence through support
-- [How we learn](https://speedymanta.com/learn/): reading, travel, events and lived experience beyond AI-first agencies
+- [Why us](https://speedymanta.com/learn/): reading, travel, events and lived experience beyond AI-first agencies
 - [Contact](https://speedymanta.com/#contact): start a project
 - [Sitemap](https://speedymanta.com/sitemap.xml): machine-readable page list
 - [robots.txt](https://speedymanta.com/robots.txt): crawler directives
