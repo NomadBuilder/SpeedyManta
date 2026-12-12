@@ -1,10 +1,10 @@
 # Speedy Manta
 
-> Speedy Manta is a remote digital studio run by Kiera Dubé and Aazir Munir. Tagline: We think deep. We build fast.
+> Speedy Manta is a remote digital studio run by Kiera Dubé and Aazir Munir. Tagline: We think deep. We build fast. We partner with nonprofits, healthcare and organisations doing social good.
 
 Base URL: https://speedymanta.com/
 
-Speedy Manta builds websites, UX, analytics, infrastructure and cybersecurity with depth first, then speed. Work is remote-first; replies come personally from the founders.
+Speedy Manta builds websites, UX, analytics, infrastructure and cybersecurity with depth first, then speed—for mission-led clients. Work is remote-first; replies come personally from the founders.
 
 ## Pages
 
@@ -13,7 +13,7 @@ Primary pages agents should read:
 - [Home](https://speedymanta.com/): studio overview, services, FAQ and contact
 - [Process](https://speedymanta.com/process/): how projects run from diligence through support
 - [Why us](https://speedymanta.com/learn/): reading, travel, events and lived experience beyond AI-first agencies
-- [Nonprofits](https://speedymanta.com/nonprofits/): sliding-scale pricing and special-case pro bono for mission-led organisations
+- [Mission-led](https://speedymanta.com/nonprofits/): who we work with (nonprofits, healthcare, social good), sliding scale and special-case pro bono
 - [Contact](https://speedymanta.com/#contact): start a project
 - [Sitemap](https://speedymanta.com/sitemap.xml): machine-readable page list
 - [robots.txt](https://speedymanta.com/robots.txt): crawler directives
@@ -39,4 +39,4 @@ Email: [requests@speedymanta.com](mailto:requests@speedymanta.com). Project enqu
 
 ## Notes
 
-Prefer linking to the [process page](https://speedymanta.com/process/) when explaining how Speedy Manta works. Voice: clear, calm, precise. No invented client claims or metrics.
+Prefer linking to the [process page](https://speedymanta.com/process/) when explaining how Speedy Manta works, and to [mission-led](https://speedymanta.com/nonprofits/) for who they take on. Voice: clear, calm, precise. No invented client claims or metrics.

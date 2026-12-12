@@ -90,9 +90,9 @@ function Learn() {
               <em>Not empty AI generation.</em>
             </h1>
             <p className="lhero__lede">
-              Plenty of agencies can spin up a site with AI. We bring something harder to copy: years on the road,
-              stacks of books, rooms full of marketers and builders, and conversations with people we did not meet on a
-              Zoom tile. That is where our judgment comes from.
+              Plenty of agencies can spin up a site with AI. We bring something harder to copy: years on the road across
+              Africa and Asia, stacks of books, and judgment aimed at nonprofits, healthcare, and social good—not empty
+              generation for whoever pays first.
             </p>
             <div className="hero__actions">
               <a className="btn btn--glow" href="#world">
@@ -298,8 +298,8 @@ function Learn() {
               <h2 id="beyond-title">You get partners who have been somewhere.</h2>
               <p>
                 Tools matter. We use them. What you cannot buy from a model is the judgment that comes from reading
-                deeply, travelling widely, presenting in rooms that push back, and learning from people we meet along the
-                way. That is the difference we bring into every Speedy Manta project.
+                deeply, travelling widely, and choosing clients whose work is worth that care—nonprofits, healthcare, and
+                social good. That is the difference we bring into every Speedy Manta project.
               </p>
               <div className="hero__actions">
                 <a className="btn btn--glow" href="/#contact">
@@ -324,7 +324,7 @@ function Learn() {
             <a href="/#services">Services</a>
             <a href="/process/">Process</a>
             <a href="/learn/">Why us</a>
-            <a href="/nonprofits/">Nonprofits</a>
+            <a href="/nonprofits/">Mission-led</a>
             <a href="/#faq">FAQ</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <p>&copy; {new Date().getFullYear()} Speedy Manta</p>

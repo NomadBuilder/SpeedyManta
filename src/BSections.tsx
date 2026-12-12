@@ -28,10 +28,10 @@ const faqs: FaqItem[] = [
     a: 'Whatever fits the problem and the team who will run it, rather than the other way around.',
   },
   {
-    q: 'Do you work with nonprofits?',
-    a: 'Yes. We offer sliding-scale pricing for nonprofits, and pro bono in special cases—same depth of care.',
+    q: 'Who do you work with?',
+    a: 'We focus on nonprofits, healthcare, and organisations doing social good. For nonprofits we also offer sliding-scale pricing, and pro bono in special cases—same depth of care.',
     href: '/nonprofits/',
-    hrefLabel: 'Read how we work with nonprofits',
+    hrefLabel: 'How we work with mission-led teams',
   },
 ]
 
@@ -52,7 +52,7 @@ export function People() {
         </picture>
         <div>
           <h3>Kiera Dubé</h3>
-          <p>UX designer and researcher — Fortune 500 companies and start-ups.</p>
+          <p>UX designer and researcher — Fortune 500 and start-up craft, aimed at missions that matter.</p>
         </div>
       </li>
       <li className="person reveal" style={{ transitionDelay: '90ms' }}>

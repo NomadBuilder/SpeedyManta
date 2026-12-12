@@ -39,7 +39,7 @@ const steps = [
 
 const beliefs = [
   { title: 'Think deeply', copy: 'The first answer is rarely the right one. We stay with a problem until we understand it.' },
-  { title: 'Care properly', copy: 'Behind every screen is a person. We build for them, and for the team who has to run it.' },
+  { title: 'Choose the work', copy: 'We focus on nonprofits, healthcare, and social good. Quality and care land harder when the mission is real.' },
   { title: 'Move with intent', copy: 'Speed is what depth buys you. We decide carefully so we can build quickly.' },
 ]
 
@@ -144,9 +144,10 @@ function App() {
               </span>
             </h1>
             <p className="hero__lede">
-              We care about the people on the other side of the screen, and we
-              work through every problem properly before we build, design and set
-              up what solves it.
+              We partner with nonprofits, healthcare teams, and organisations
+              doing social good. We care about the people on the other side of
+              the screen—and we work through every problem properly before we
+              build.
             </p>
             <div className="hero__actions">
               <a className="btn btn--glow" href="#contact">
@@ -264,14 +265,15 @@ function App() {
               </div>
               <div className="studio__text reveal">
                 <p>
-                  Kiera Dubé and Aazir Munir run Speedy Manta together, and have
-                  spent years working while travelling the world. It has taught
-                  us to communicate clearly across time zones, to adapt quickly,
-                  and to pay close attention to what is in front of us.
+                  Kiera Dubé and Aazir Munir run Speedy Manta together. We have
+                  spent years working while travelling the world—Africa, Asia,
+                  and beyond—and that shaped who we choose to build with:
+                  nonprofits, healthcare, and teams doing social good.
                 </p>
                 <p>
                   Kiera is a thoughtful UX designer and researcher who has
-                  worked with Fortune 500 companies and start-ups alike.
+                  worked with Fortune 500 companies and start-ups. She brings
+                  that craft to missions that need it most.
                 </p>
                 <p>
                   Aazir comes from physics and philosophy, then a career
@@ -281,7 +283,7 @@ function App() {
                 </p>
                 <p>
                   We give 5% of profits to causes that keep people and places
-                  whole.
+                  whole—and we keep our client list pointed the same way.
                 </p>
                 <a className="link" href="https://aazirmunir.com" target="_blank" rel="noreferrer">
                   More from Aazir at aazirmunir.com ↗
@@ -313,7 +315,10 @@ function App() {
             <a className="contact__mail reveal" href={`mailto:${EMAIL}`}>
               {EMAIL}
             </a>
-            <p className="contact__note reveal">Tell us what you are trying to make happen. We reply personally.</p>
+            <p className="contact__note reveal">
+              If you are a nonprofit, healthcare team, or organisation doing social good—tell us what you are trying to
+              make happen. We reply personally.
+            </p>
             <EnquiryForm />
           </div>
         </section>
@@ -329,7 +334,7 @@ function App() {
             <a href="#services">Services</a>
             <a href="/process/">Process</a>
             <a href="/learn/">Why us</a>
-            <a href="/nonprofits/">Nonprofits</a>
+            <a href="/nonprofits/">Mission-led</a>
             <a href="#faq">FAQ</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             <p>&copy; {new Date().getFullYear()} Speedy Manta</p>
