@@ -142,7 +142,7 @@ function App({ variant = 'a' }: { variant?: 'a' | 'b' }) {
               up what solves it.
             </p>
             <div className="hero__actions">
-              <a className="btn btn--glow" href={`mailto:${EMAIL}`}>
+              <a className="btn btn--glow" href="#contact">
                 Start a project
                 <span aria-hidden="true">&rarr;</span>
               </a>
