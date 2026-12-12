@@ -65,10 +65,10 @@ function Nonprofits() {
         <section className="nphero" id="top" aria-labelledby="nphero-title">
           <div className="nphero__media" aria-hidden="true">
             <Photo
-              base="/photos/learn-trail"
+              base="/photos/dive-manta"
               alt=""
-              width={1024}
-              height={576}
+              width={1598}
+              height={900}
               sizes="100vw"
               priority
             />
@@ -121,10 +121,10 @@ function Nonprofits() {
 
         <figure className="np-shot">
           <Photo
-            base="/photos/learn-coast"
-            alt="Open coastline under a wide sky—the kind of place that makes environmental care feel immediate."
-            width={1024}
-            height={576}
+            base="/photos/dive-deep"
+            alt="A diver in quiet open water—the kind of place that makes care for the environment feel immediate."
+            width={1600}
+            height={900}
             sizes="100vw"
           />
         </figure>
