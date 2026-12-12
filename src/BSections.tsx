@@ -195,7 +195,7 @@ export function People() {
           <source type="image/webp" srcSet="/people/kiera.webp" />
           <img
             src="/people/kiera.jpg"
-            alt="Portrait of Kiera Dube"
+            alt="Portrait of Kiera Dubé"
             width={800}
             height={800}
             loading="lazy"
@@ -203,7 +203,7 @@ export function People() {
           />
         </picture>
         <div>
-          <h3>Kiera Dube</h3>
+          <h3>Kiera Dubé</h3>
           <p>UX designer and researcher — Fortune 500 companies and start-ups.</p>
         </div>
       </li>

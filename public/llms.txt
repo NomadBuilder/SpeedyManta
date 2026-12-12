@@ -1,6 +1,6 @@
 # Speedy Manta
 
-> Speedy Manta is a remote digital studio run by Kiera Dube and Aazir Munir. Tagline: We think deep. We build fast.
+> Speedy Manta is a remote digital studio run by Kiera Dubé and Aazir Munir. Tagline: We think deep. We build fast.
 
 Base URL: https://speedymanta.com/
 
@@ -28,7 +28,7 @@ Seven project stages: Due Diligence → Functional Specs → Wireframes → Mock
 
 ## People
 
-- [Kiera Dube](https://speedymanta.com/#studio) — UX designer and researcher; co-founder
+- [Kiera Dubé](https://speedymanta.com/#studio) — UX designer and researcher; co-founder
 - [Aazir Munir](https://aazirmunir.com/) — co-founder; physics and philosophy background; digital products and AI tools
 - [Aazir on Goodreads](https://www.goodreads.com/user/show/14018739-aazir): reading list
 - [Kiera on Goodreads](https://www.goodreads.com/user/show/64133797-kie): reading list
