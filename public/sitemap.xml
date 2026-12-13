@@ -34,4 +34,18 @@
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://speedymanta.com/nonprofits/" />
   </url>
+  <url>
+    <loc>https://speedymanta.com/privacy/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speedymanta.com/privacy/" />
+  </url>
+  <url>
+    <loc>https://speedymanta.com/terms/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speedymanta.com/terms/" />
+  </url>
 </urlset>

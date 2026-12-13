@@ -1,0 +1,69 @@
+.legal-page {
+  min-height: 100svh;
+  background: linear-gradient(180deg, #0a4e69 0%, #041a2b 45%, #02090f 100%);
+  color: var(--foam);
+}
+
+.legal {
+  padding: 7.5rem 0 5rem;
+}
+
+.legal__kicker {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: var(--foam-dim);
+}
+
+.legal h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-weight: 700;
+  font-variation-settings: 'wdth' 90;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+  max-width: 16ch;
+}
+
+.legal__updated {
+  margin: 0 0 2.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--foam-dim);
+}
+
+.legal__body {
+  max-width: 42rem;
+  display: grid;
+  gap: 1.6rem;
+}
+
+.legal__body h2 {
+  margin: 0.4rem 0 0;
+  font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+  font-weight: 650;
+  font-variation-settings: 'wdth' 95;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  max-width: none;
+}
+
+.legal__body p,
+.legal__body li {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: rgba(233, 248, 250, 0.88);
+}
+
+.legal__body ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.legal__body a {
+  color: var(--glow);
+}

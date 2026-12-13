@@ -15,6 +15,8 @@ Primary pages agents should read:
 - [Why us](https://speedymanta.com/learn/): reading, travel, events and lived experience beyond AI-first agencies
 - [Mission-led](https://speedymanta.com/nonprofits/): who we work with (nonprofits, healthcare, social good), sliding scale and special-case pro bono
 - [Contact](https://speedymanta.com/#contact): start a project
+- [Privacy](https://speedymanta.com/privacy/): how enquiries and site data are handled
+- [Terms](https://speedymanta.com/terms/): website terms of use
 - [Sitemap](https://speedymanta.com/sitemap.xml): machine-readable page list
 - [robots.txt](https://speedymanta.com/robots.txt): crawler directives
 
