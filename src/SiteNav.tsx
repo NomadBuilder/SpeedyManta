@@ -1,6 +1,6 @@
 import { useEffect, useId, useState } from 'react'
 
-type Page = 'home' | 'process' | 'learn' | 'nonprofits'
+type Page = 'home' | 'process' | 'learn' | 'nonprofits' | 'legal'
 
 const PREFETCH = ['/', '/process/', '/learn/'] as const
 

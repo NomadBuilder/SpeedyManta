@@ -3,6 +3,7 @@ import './App.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
 import { EnquiryForm, Faq, People } from './BSections'
 import { Photo } from './Photo'
+import { SiteFooter } from './SiteFooter'
 import { SiteNav } from './SiteNav'
 
 const EMAIL = 'requests@speedymanta.com'
@@ -321,23 +322,7 @@ function App() {
         </section>
       </main>
 
-      <footer className="foot">
-        <div className="wrap foot__inner">
-          <div className="foot__brand">
-            <p className="foot__name">Speedy Manta</p>
-            <p className="foot__give">5% of profits to causes that keep people and places whole.</p>
-          </div>
-          <div className="foot__meta">
-            <a href="#services">Services</a>
-            <a href="/process/">Process</a>
-            <a href="/learn/">Why us</a>
-            <a href="/nonprofits/">Mission-led</a>
-            <a href="#faq">FAQ</a>
-            <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
-            <p>&copy; {new Date().getFullYear()} Speedy Manta</p>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter homeHref="" />
     </div>
   )
 }

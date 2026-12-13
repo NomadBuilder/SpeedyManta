@@ -12,6 +12,8 @@ export default defineConfig({
         process: resolve(__dirname, 'process/index.html'),
         learn: resolve(__dirname, 'learn/index.html'),
         nonprofits: resolve(__dirname, 'nonprofits/index.html'),
+        privacy: resolve(__dirname, 'privacy/index.html'),
+        terms: resolve(__dirname, 'terms/index.html'),
       },
     },
   },

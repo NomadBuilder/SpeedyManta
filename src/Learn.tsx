@@ -4,8 +4,7 @@ import { Band, OceanLayers, useDescent, useReveal } from './ocean'
 import { LearnGlobe } from './LearnGlobe'
 import { Photo } from './Photo'
 import { SiteNav } from './SiteNav'
-
-const EMAIL = 'requests@speedymanta.com'
+import { SiteFooter } from './SiteFooter'
 
 const reading = [
   {
@@ -314,23 +313,7 @@ function Learn() {
         </section>
       </main>
 
-      <footer className="foot">
-        <div className="wrap foot__inner">
-          <div className="foot__brand">
-            <p className="foot__name">Speedy Manta</p>
-            <p className="foot__give">5% of profits to causes that keep people and places whole.</p>
-          </div>
-          <div className="foot__meta">
-            <a href="/#services">Services</a>
-            <a href="/process/">Process</a>
-            <a href="/learn/">Why us</a>
-            <a href="/nonprofits/">Mission-led</a>
-            <a href="/#faq">FAQ</a>
-            <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
-            <p>&copy; {new Date().getFullYear()} Speedy Manta</p>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   )
 }
