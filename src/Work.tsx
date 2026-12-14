@@ -97,19 +97,25 @@ function Work() {
         </section>
 
         <section className="work-sec" id="challenge" aria-labelledby="challenge-title">
-          <div className="wrap work-narrow">
-            <Band m={400} label="Twilight" note="Why it mattered." />
+          <div className="wrap">
+            <Band m={400} label="Twilight" note="The problem." />
             <h2 id="challenge-title" className="reveal">
-              The brief
+              The problem
             </h2>
             <div className="work-prose reveal">
               <p>
-                Canadian Virtual Hospice serves patients, families, and clinicians across a bilingual network of
-                sites—work that has to stay online and under their control.
+                Canadian Virtual Hospice is not one website. It is a bilingual network of public sites, programme
+                properties, and the editors behind them—serving patients, families, and clinicians who need the
+                network to stay up.
               </p>
               <p>
-                They needed that estate on cloud they own, with the same public addresses people already trust, and a
-                studio that could handle infrastructure and ongoing ops without fracturing the mission across vendors.
+                That estate was spread across different vendors and environments. Ownership was hard to see. DNS sat
+                outside their control. Keeping a clear picture of what lived where—and who could change it—was
+                nearly impossible.
+              </p>
+              <p>
+                They needed the whole network on cloud they own, with the same public addresses people already
+                trust, and one studio accountable for infrastructure and ongoing ops.
               </p>
             </div>
           </div>
