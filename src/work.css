@@ -18,19 +18,19 @@
 
 .whero__thesis {
   margin: 0 0 1rem;
-  max-width: 22ch;
-  font-size: clamp(1.35rem, 3vw, 1.85rem);
+  max-width: 20ch;
+  font-size: clamp(1.45rem, 3.4vw, 2.1rem);
   font-weight: 650;
   font-variation-settings: 'wdth' 92;
   letter-spacing: -0.03em;
-  line-height: 1.15;
+  line-height: 1.12;
   color: var(--glow);
 }
 
 .whero__lede {
   margin: 0 0 2rem;
-  max-width: 36rem;
-  font-size: clamp(1.02rem, 2vw, 1.12rem);
+  max-width: 34rem;
+  font-size: clamp(1.05rem, 2vw, 1.18rem);
   line-height: 1.55;
   color: rgba(233, 248, 250, 0.88);
 }
@@ -83,67 +83,34 @@
 .work-prose {
   display: grid;
   gap: 1rem;
-  max-width: 40rem;
+  max-width: 38rem;
 }
 
 .work-prose p {
   margin: 0;
-  font-size: 1.05rem;
+  font-size: 1.08rem;
   line-height: 1.65;
   color: rgba(233, 248, 250, 0.88);
 }
 
-.work-intro {
-  margin: 0 0 1.75rem;
-  max-width: 40rem;
-  font-size: 1.05rem;
-  line-height: 1.55;
-  color: rgba(233, 248, 250, 0.88);
-}
+/* Keys — punchy overview */
 
-.work-aside {
-  margin: 1.75rem 0 0;
-  max-width: 40rem;
-  font-size: 0.98rem;
-  line-height: 1.55;
-  color: var(--foam-dim);
-}
-
-/* Estate inventory */
-
-.westate {
+.wkeys {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0;
+  max-width: 42rem;
   border-top: 1px solid var(--line-dark);
-  max-width: 48rem;
 }
 
-.westate li {
-  display: grid;
-  gap: 0.25rem;
-  padding: 1.1rem 1.25rem 1.1rem 0;
+.wkeys li {
+  margin: 0;
+  padding: 1.15rem 0;
   border-bottom: 1px solid var(--line-dark);
-}
-
-.westate li:nth-child(even) {
-  padding-left: 1.25rem;
-  border-left: 1px solid var(--line-dark);
-}
-
-.westate__name {
-  font-size: 1.05rem;
-  font-weight: 650;
-  letter-spacing: -0.02em;
-}
-
-.westate__note {
-  font-size: 0.92rem;
-  line-height: 1.4;
-  color: var(--foam-dim);
+  font-size: clamp(1.15rem, 2.4vw, 1.4rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.35;
 }
 
 .wshot {
@@ -171,61 +138,7 @@
   color: var(--foam-dim);
 }
 
-/* Simple before → after */
-
-.wshift {
-  margin: 0;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  gap: clamp(0.85rem, 2vw, 1.5rem);
-  align-items: stretch;
-}
-
-.wshift__side {
-  padding: clamp(1.35rem, 3vw, 2rem);
-  border: 1px solid var(--line-dark);
-  border-radius: 6px;
-  background: rgba(2, 9, 15, 0.4);
-}
-
-.wshift__side--after {
-  border-color: rgba(243, 236, 221, 0.3);
-}
-
-.wshift__label {
-  margin: 0 0 0.65rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.05em;
-  color: var(--glow);
-}
-
-.wshift__big {
-  margin: 0 0 0.55rem;
-  font-size: clamp(1.5rem, 3vw, 2.1rem);
-  font-weight: 750;
-  font-variation-settings: 'wdth' 90;
-  letter-spacing: -0.03em;
-  line-height: 1.05;
-}
-
-.wshift__sub {
-  margin: 0;
-  font-size: 0.98rem;
-  line-height: 1.45;
-  color: var(--foam-dim);
-}
-
-.wshift__arrow {
-  align-self: center;
-  width: 1.35rem;
-  height: 1.35rem;
-  border-right: 2px solid var(--glow);
-  border-bottom: 2px solid var(--glow);
-  transform: rotate(-45deg);
-}
-
-/* What we did */
+/* Approach */
 
 .wdid {
   list-style: none;
@@ -257,8 +170,8 @@
 
 .wdid p {
   margin: 0;
-  max-width: 40rem;
-  font-size: 1.02rem;
+  max-width: 38rem;
+  font-size: 1.05rem;
   line-height: 1.55;
   color: var(--foam-dim);
 }
@@ -275,21 +188,21 @@
 }
 
 .wresults li {
-  max-width: 42rem;
+  max-width: 40rem;
   padding: 1.35rem 0;
   border-bottom: 1px solid var(--line-dark);
 }
 
 .wresults h3 {
   margin: 0 0 0.4rem;
-  font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+  font-size: clamp(1.3rem, 2.6vw, 1.75rem);
   font-weight: 700;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.03em;
 }
 
 .wresults p {
   margin: 0;
-  font-size: 1.02rem;
+  font-size: 1.05rem;
   line-height: 1.55;
   color: var(--foam-dim);
 }
@@ -300,13 +213,13 @@
 
 .work-cta h2 {
   margin: 0 0 1rem;
-  max-width: 16ch;
+  max-width: 18ch;
 }
 
 .work-cta p {
   margin: 0 0 1.75rem;
-  max-width: 36rem;
-  font-size: 1.08rem;
+  max-width: 34rem;
+  font-size: 1.1rem;
   line-height: 1.55;
   color: var(--foam-dim);
 }
@@ -314,24 +227,6 @@
 @media (max-width: 720px) {
   .whero__meta {
     grid-template-columns: 1fr;
-  }
-
-  .westate {
-    grid-template-columns: 1fr;
-  }
-
-  .westate li:nth-child(even) {
-    padding-left: 0;
-    border-left: none;
-  }
-
-  .wshift {
-    grid-template-columns: 1fr;
-  }
-
-  .wshift__arrow {
-    justify-self: center;
-    transform: rotate(45deg);
   }
 
   .wdid li {
