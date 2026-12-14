@@ -2,7 +2,7 @@ import { useEffect, useId, useState } from 'react'
 
 type Page = 'home' | 'process' | 'learn' | 'nonprofits' | 'work' | 'legal'
 
-const PREFETCH = ['/', '/process/', '/learn/', '/work/'] as const
+const PREFETCH = ['/', '/process/', '/learn/'] as const
 
 function prefetch(href: string) {
   if (typeof document === 'undefined') return
@@ -109,14 +109,6 @@ export function SiteNav({ page }: { page: Page }) {
           onClick={close}
         >
           Process
-        </a>
-        <a
-          href="/work/"
-          aria-current={page === 'work' ? 'page' : undefined}
-          onPointerEnter={() => prefetch('/work/')}
-          onClick={close}
-        >
-          Work
         </a>
         <a
           href="/learn/"
