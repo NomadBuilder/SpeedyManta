@@ -117,9 +117,9 @@ function Work() {
 
         <section className="work-sec" id="capabilities" aria-labelledby="capabilities-title">
           <div className="wrap">
-            <Band m={1200} label="Midnight" note="What we bring." />
+            <Band m={1200} label="Midnight" note="How we work." />
             <h2 id="capabilities-title" className="reveal">
-              What this shows we can do
+              How we worked
             </h2>
             <ol className="wdid">
               {capabilities.map((item, i) => (
