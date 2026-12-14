@@ -101,9 +101,28 @@
   color: var(--foam-dim);
 }
 
-.work-live {
+.wshot {
   margin: 2rem 0 0;
-  font-size: 1.02rem;
+  max-width: 44rem;
+}
+
+.wshot a {
+  display: block;
+  border: 1px solid var(--line-dark);
+  border-radius: 6px;
+  overflow: hidden;
+  background: rgba(2, 9, 15, 0.5);
+}
+
+.wshot img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.wshot figcaption {
+  margin: 0.75rem 0 0;
+  font-size: 0.95rem;
   color: var(--foam-dim);
 }
 

@@ -154,12 +154,24 @@ function Work() {
                 </li>
               ))}
             </ul>
-            <p className="work-live reveal">
-              See it live:{' '}
-              <a className="link" href="https://www.virtualhospice.ca/" target="_blank" rel="noreferrer">
-                virtualhospice.ca ↗
+            <figure className="wshot reveal">
+              <a href="https://www.virtualhospice.ca/" target="_blank" rel="noreferrer">
+                <img
+                  src="/work/virtualhospice-home.jpg"
+                  alt="Homepage of virtualhospice.ca as it appears live today."
+                  width={1200}
+                  height={750}
+                  loading="lazy"
+                  decoding="async"
+                />
               </a>
-            </p>
+              <figcaption>
+                Live today —{' '}
+                <a className="link" href="https://www.virtualhospice.ca/" target="_blank" rel="noreferrer">
+                  virtualhospice.ca ↗
+                </a>
+              </figcaption>
+            </figure>
           </div>
         </section>
 
