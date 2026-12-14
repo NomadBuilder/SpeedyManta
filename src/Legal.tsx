@@ -159,13 +159,11 @@ export function Legal({ doc }: { doc: Doc }) {
       <SiteNav page="legal" />
       <main id="main" className="legal">
         <div className="wrap">
-          <div className="legal__column">
-            <p className="legal__kicker">Speedy Manta</p>
-            <h1>{title}</h1>
-            <p className="legal__updated">Last updated {UPDATED}</p>
-            <div className="legal__body">
-              <Body />
-            </div>
+          <p className="legal__kicker">Speedy Manta</p>
+          <h1>{title}</h1>
+          <p className="legal__updated">Last updated {UPDATED}</p>
+          <div className="legal__body">
+            <Body />
           </div>
         </div>
       </main>
