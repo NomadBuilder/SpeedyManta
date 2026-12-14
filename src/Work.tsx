@@ -156,22 +156,14 @@ function Work() {
               ))}
             </ul>
             <figure className="wshot reveal">
-              <a href="https://www.virtualhospice.ca/" target="_blank" rel="noreferrer">
-                <img
-                  src="/work/virtualhospice-home.jpg"
-                  alt="Homepage of virtualhospice.ca as it appears live today."
-                  width={1200}
-                  height={750}
-                  loading="lazy"
-                  decoding="async"
-                />
-              </a>
-              <figcaption>
-                Live today —{' '}
-                <a className="link" href="https://www.virtualhospice.ca/" target="_blank" rel="noreferrer">
-                  virtualhospice.ca ↗
-                </a>
-              </figcaption>
+              <img
+                src="/work/virtualhospice-home.jpg"
+                alt="Homepage of Canadian Virtual Hospice."
+                width={1200}
+                height={750}
+                loading="lazy"
+                decoding="async"
+              />
             </figure>
           </div>
         </section>
