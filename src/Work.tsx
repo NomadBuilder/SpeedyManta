@@ -5,38 +5,38 @@ import { SiteFooter } from './SiteFooter'
 import { SiteNav } from './SiteNav'
 
 const keys = [
-  'A multi-site bilingual estate moved onto cloud the organisation owns',
-  'Same public URLs—no broken bookmarks, no forced rebrand',
-  'Lifted, proven, then cut over—so the mission never went dark',
+  'A bilingual, multi-site healthcare estate on cloud the client owns',
+  'Same public URLs—visitors never had to relearn where to go',
+  'Infrastructure and ongoing ops from one studio that stays accountable',
 ]
 
-const approach = [
+const capabilities = [
   {
-    title: 'Ownership first',
-    copy: 'We design moves so the client holds the keys—not another vendor. Control of hosting, DNS, and day-to-day ops is the point of the work.',
+    title: 'Complex estates, one move',
+    copy: 'We take multi-site, bilingual networks—public sites, editors, and the systems underneath—and land them on cloud you control.',
   },
   {
-    title: 'Continuity over drama',
-    copy: 'Families and clinicians keep the same front doors. We stand the new estate up beside the old one, prove it, then flip—quietly.',
+    title: 'Continuity by design',
+    copy: 'Same domains. Same bookmarks. The infrastructure changes; the people who rely on the sites keep the front door they already trust.',
   },
   {
-    title: 'Partners after the cutover',
-    copy: 'Migrations fail in the weeks after DNS. We stay for the messy middle: request board, mailbox, and the details only live traffic reveals.',
+    title: 'Ownership that sticks',
+    copy: 'We build so you hold the keys—hosting, DNS, day-to-day ops—and we stay as the partner who keeps the estate healthy after go-live.',
   },
 ]
 
 const outcomes = [
   {
-    title: 'Their stack. Their mission.',
-    copy: 'A whole palliative and grief web network now runs under CVH’s own Azure—not split across hosts they did not control.',
+    title: 'Cloud they own',
+    copy: 'Canadian Virtual Hospice’s palliative and grief web network now runs on Azure under their control—ready for the long term.',
   },
   {
-    title: 'Familiar for every visitor',
-    copy: 'English and French sites kept the addresses people already trusted. The infrastructure changed. The front door did not.',
+    title: 'A familiar public face',
+    copy: 'English and French properties kept the addresses families and clinicians already used. No forced rebrand of the front door.',
   },
   {
-    title: 'Ready when it mattered',
-    copy: 'When a prior host went dark on the main site, the Azure copy was already healthy. Cutover was a switch—not a scramble.',
+    title: 'A studio built for this',
+    copy: 'Infrastructure, web, and ongoing support in one place—so mission-critical work does not get handed off between vendors mid-flight.',
   },
 ]
 
@@ -60,8 +60,8 @@ function Work() {
             </h1>
             <p className="whero__thesis reveal">They own the stack that serves their mission.</p>
             <p className="whero__lede reveal">
-              Speedy Manta moved a bilingual healthcare web estate off vendor hosts and onto cloud Canadian Virtual
-              Hospice controls—same public URLs, zero drama for the people who rely on it.
+              Speedy Manta moved a bilingual healthcare web estate onto cloud Canadian Virtual Hospice controls—same
+              public URLs, full ownership, and a partner who stays.
             </p>
             <dl className="whero__meta reveal">
               <div>
@@ -98,32 +98,31 @@ function Work() {
 
         <section className="work-sec" id="challenge" aria-labelledby="challenge-title">
           <div className="wrap work-narrow">
-            <Band m={400} label="Twilight" note="What was at stake." />
+            <Band m={400} label="Twilight" note="Why it mattered." />
             <h2 id="challenge-title" className="reveal">
-              The challenge
+              The brief
             </h2>
             <div className="work-prose reveal">
               <p>
                 Canadian Virtual Hospice serves patients, families, and clinicians across a bilingual network of
-                sites—at moments when the internet cannot simply “be down.”
+                sites—work that has to stay online and under their control.
               </p>
               <p>
-                That network sat on hosts someone else controlled. Ownership was fuzzy. Risk was real. They needed a
-                careful move to cloud they own—without asking the public to learn new addresses or survive an outage
-                mid-crisis.
+                They needed that estate on cloud they own, with the same public addresses people already trust, and a
+                studio that could handle infrastructure and ongoing ops without fracturing the mission across vendors.
               </p>
             </div>
           </div>
         </section>
 
-        <section className="work-sec" id="approach" aria-labelledby="approach-title">
+        <section className="work-sec" id="capabilities" aria-labelledby="capabilities-title">
           <div className="wrap">
-            <Band m={1200} label="Midnight" note="How we work." />
-            <h2 id="approach-title" className="reveal">
-              How we approached it
+            <Band m={1200} label="Midnight" note="What we bring." />
+            <h2 id="capabilities-title" className="reveal">
+              What this shows we can do
             </h2>
             <ol className="wdid">
-              {approach.map((item, i) => (
+              {capabilities.map((item, i) => (
                 <li className="reveal" key={item.title} style={{ transitionDelay: `${i * 60}ms` }}>
                   <span className="wdid__n">{String(i + 1).padStart(2, '0')}</span>
                   <div>
@@ -138,7 +137,7 @@ function Work() {
 
         <section className="work-sec work-sec--accent" id="results" aria-labelledby="results-title">
           <div className="wrap">
-            <Band m={2800} label="Still descending" note="What changed." />
+            <Band m={2800} label="Still descending" note="The outcome." />
             <h2 id="results-title" className="reveal">
               The result
             </h2>
@@ -174,11 +173,11 @@ function Work() {
         <section className="work-cta" aria-labelledby="work-cta-title">
           <div className="wrap">
             <h2 id="work-cta-title" className="reveal">
-              Stuck on a host you don’t control?
+              Want a stack you actually own?
             </h2>
             <p className="reveal">
-              We move mission-critical sites onto cloud you own—quietly, carefully, and with support after the flip.
-              Nonprofits, healthcare, and social good are home turf.
+              We help nonprofits, healthcare, and social-good organisations move mission-critical sites onto cloud
+              they control—and stay as the team that keeps them running.
             </p>
             <div className="hero__actions reveal">
               <a className="btn btn--glow" href="/#contact">
