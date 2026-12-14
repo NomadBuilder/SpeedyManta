@@ -5,7 +5,13 @@
 }
 
 .legal {
-  padding: 7.5rem 0 5rem;
+  padding: clamp(7.5rem, 14vw, 10.5rem) 0 clamp(4rem, 8vw, 6rem);
+}
+
+/* Match site gutters via .wrap; center the reading column so L/R empty space balances. */
+.legal__column {
+  width: min(100%, 44rem);
+  margin-inline: auto;
 }
 
 .legal__kicker {
@@ -34,7 +40,6 @@
 }
 
 .legal__body {
-  max-width: 42rem;
   display: grid;
   gap: 1.6rem;
 }
