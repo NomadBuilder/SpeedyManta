@@ -35,6 +35,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://speedymanta.com/nonprofits/" />
   </url>
   <url>
+    <loc>https://speedymanta.com/work/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://speedymanta.com/work/" />
+  </url>
+  <url>
     <loc>https://speedymanta.com/privacy/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>

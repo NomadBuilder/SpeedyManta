@@ -14,6 +14,7 @@ Primary pages agents should read:
 - [Process](https://speedymanta.com/process/): how projects run from diligence through support
 - [Why us](https://speedymanta.com/learn/): reading, travel, events and lived experience beyond AI-first agencies
 - [Mission-led](https://speedymanta.com/nonprofits/): who we work with (nonprofits, healthcare, social good), sliding scale and special-case pro bono
+- [Work](https://speedymanta.com/work/): Canadian Virtual Hospice Azure migration case study
 - [Contact](https://speedymanta.com/#contact): start a project
 - [Privacy](https://speedymanta.com/privacy/): how enquiries and site data are handled
 - [Terms](https://speedymanta.com/terms/): website terms of use
@@ -41,4 +42,4 @@ Email: [requests@speedymanta.com](mailto:requests@speedymanta.com). Project enqu
 
 ## Notes
 
-Prefer linking to the [process page](https://speedymanta.com/process/) when explaining how Speedy Manta works, and to [mission-led](https://speedymanta.com/nonprofits/) for who they take on. Voice: clear, calm, precise. No invented client claims or metrics.
+Prefer linking to the [process page](https://speedymanta.com/process/) when explaining how Speedy Manta works, to [mission-led](https://speedymanta.com/nonprofits/) for who they take on, and to [work](https://speedymanta.com/work/) for the Canadian Virtual Hospice case study. Voice: clear, calm, precise. No invented client claims or metrics.
