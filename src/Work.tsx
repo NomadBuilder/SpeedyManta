@@ -39,7 +39,7 @@ const phases = [
     copy: 'Handoff packages, database restores, parity checks, and App Service builds in Canada East—before public DNS moved—so cutover was a switch, not a rebuild under fire.',
   },
   {
-    title: 'Cut over without renaming the internet',
+    title: 'Same domains, new hosts',
     copy: 'Public hostnames stayed. Quilts and Umbraco content moved in August; Virtual Hospice and the remaining legacy-host sites followed once Azure copies were live and DNS was under CVH control.',
   },
   {
