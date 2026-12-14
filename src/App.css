@@ -807,6 +807,13 @@ h2 {
   border-radius: 6px;
   overflow: hidden;
   background: rgba(2, 9, 15, 0.35);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s ease;
+}
+
+.case:hover {
+  border-color: rgba(233, 248, 250, 0.35);
 }
 
 .case__visual {
