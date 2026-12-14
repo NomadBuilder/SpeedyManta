@@ -4,33 +4,46 @@ import { Band, OceanLayers, useDescent, useReveal } from './ocean'
 import { SiteFooter } from './SiteFooter'
 import { SiteNav } from './SiteNav'
 
+const estate = [
+  { name: 'Virtual Hospice & Portail', note: 'Main EN + FR public sites' },
+  { name: 'Living My Culture', note: 'Culture and care content' },
+  { name: 'Caring Together', note: 'EN + Soignons Ensemble FR' },
+  { name: 'Healing Quilt', note: 'Public quilt experience' },
+  { name: 'Saluting Service', note: 'EN + FR veterans programme' },
+  { name: 'About Grief / LeDeuil', note: 'Grief resources, both languages' },
+  { name: 'Shaped by Service', note: 'Content programme site' },
+  { name: 'Ask a Professional', note: 'Clinical Q&A platform' },
+  { name: 'Content CMS', note: 'Editors for multiple properties' },
+  { name: 'Staff tools', note: 'CMS, tags, and supporting apps' },
+]
+
 const did = [
   {
-    title: 'Lift first',
-    copy: 'Stood up the sites on CVH’s own Azure—tested and parity-checked—while public traffic still hit the old hosts.',
+    title: 'Map the whole estate',
+    copy: 'Inventoried every public property, CMS, database, and DNS dependency across two prior hosts—so nothing important was left behind or flipped by accident.',
   },
   {
-    title: 'Flip DNS, keep URLs',
-    copy: 'Moved domains when ready. Families and clinicians kept the same bookmarks; ownership moved underneath.',
+    title: 'Lift, prove parity, then cut over',
+    copy: 'Stood each property up on CVH Azure while traffic still hit the old hosts. Checked pages and behaviour matched. Only then moved DNS—site by site, same public URLs.',
   },
   {
-    title: 'Stay for ops',
-    copy: 'Request board, mailbox, and the messy legacy details that only show up after cutover—not a drop-and-run migrate.',
+    title: 'Stay for the messy middle',
+    copy: 'Media gaps, editor quirks, shared logins, bilingual domains, and the day the old Virtual Hospice hung. Request board and mailbox after cutover—not a drop-and-run migrate.',
   },
 ]
 
 const outcomes = [
   {
-    title: 'One Azure estate',
-    copy: 'Virtual Hospice, Portail, Living My Culture, Caring Together, quilts, content CMS, and Ask a Professional now run under CVH control.',
+    title: 'One estate CVH controls',
+    copy: 'The sites families and clinicians use—plus the editors and tools behind them—now run under CVH’s Azure, not split across vendor boxes.',
   },
   {
-    title: 'Same public addresses',
-    copy: 'No rebrand of the URLs. The front door stayed familiar while the infrastructure changed.',
+    title: 'Same bookmarks, same domains',
+    copy: 'No rebrand of the URLs. The front doors stayed familiar while ownership moved underneath.',
   },
   {
-    title: 'Ready when the old host failed',
-    copy: 'When Virtual Hospice hung on the previous host in October, the Azure copy was already healthy—so cutover was a switch, not an invention.',
+    title: 'Ready when a host failed',
+    copy: 'When Virtual Hospice hung on a previous host in October, the Azure copy was already healthy—so cutover was a switch, not an invention under pressure.',
   },
 ]
 
@@ -52,23 +65,24 @@ function Work() {
             <h1 id="whero-title" className="reveal">
               Canadian Virtual Hospice
             </h1>
-            <p className="whero__thesis reveal">Owned infrastructure. Same front door.</p>
+            <p className="whero__thesis reveal">A whole web estate—moved without breaking the front door.</p>
             <p className="whero__lede reveal">
-              Speedy Manta moved a bilingual palliative and grief web estate off two prior hosts onto Azure that CVH
-              owns—then stayed to keep it running.
+              Speedy Manta took a bilingual palliative and grief network off two prior hosts and onto Azure that CVH
+              owns: more than a dozen public properties, the editors behind them, and the DNS that tied it all
+              together—then stayed to keep it running.
             </p>
             <dl className="whero__meta reveal">
               <div>
-                <dt>Industry</dt>
-                <dd>Healthcare · nonprofit</dd>
+                <dt>Scope</dt>
+                <dd>10+ public properties</dd>
               </div>
               <div>
-                <dt>Services</dt>
-                <dd>Infrastructure · web · ops</dd>
+                <dt>Languages</dt>
+                <dd>English + French</dd>
               </div>
               <div>
-                <dt>Region</dt>
-                <dd>Canada</dd>
+                <dt>Move</dt>
+                <dd>Two hosts → CVH Azure</dd>
               </div>
             </dl>
           </div>
@@ -82,35 +96,58 @@ function Work() {
             </h2>
             <div className="work-prose reveal">
               <p>
-                Canadian Virtual Hospice serves patients, families, and clinicians across a network of bilingual
-                sites—Virtual Hospice, Living My Culture, Caring Together, quilts, Ask a Professional, and more.
+                Canadian Virtual Hospice is not one website. It is a network people rely on in hard moments—main
+                hospice sites in English and French, culture and caregiving programmes, grief resources, quilts,
+                Ask a Professional, and the content systems staff use every day.
               </p>
               <p>
-                That estate lived across two previous hosting arrangements. Ownership was fuzzy, DNS sat with
-                middlemen, and a serious outage on the old Virtual Hospice made the risk impossible to ignore: the
-                mission could not go dark while someone else held the keys.
+                That network lived across two previous hosting arrangements. Ownership was fuzzy, DNS sat with
+                middlemen, and every property had its own quirks. A serious outage on the old Virtual Hospice made
+                the risk plain: the mission could not go dark while someone else held the keys—and a half-move
+                would leave half the estate stranded.
               </p>
             </div>
           </div>
         </section>
 
+        <section className="work-sec" id="estate" aria-labelledby="estate-title">
+          <div className="wrap">
+            <Band m={400} label="Twilight" note="What had to move." />
+            <h2 id="estate-title" className="reveal">
+              What had to stay in check
+            </h2>
+            <p className="work-intro reveal">
+              Each property needed a home on CVH Azure, a clean cutover, and the same public address families
+              already knew.
+            </p>
+            <ul className="westate">
+              {estate.map((item, i) => (
+                <li className="reveal" key={item.name} style={{ transitionDelay: `${i * 40}ms` }}>
+                  <span className="westate__name">{item.name}</span>
+                  <span className="westate__note">{item.note}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         <section className="work-sec" id="shift" aria-labelledby="shift-title">
           <div className="wrap">
-            <Band m={500} label="Twilight" note="The shift." />
+            <Band m={700} label="Midnight" note="The shift." />
             <h2 id="shift-title" className="reveal">
-              From vendor hosts to CVH Azure
+              From split hosts to one estate
             </h2>
             <figure className="wshift reveal" aria-label="Before two prior hosts, after CVH Azure">
               <div className="wshift__side">
                 <p className="wshift__label">Before</p>
                 <p className="wshift__big">Two prior hosts</p>
-                <p className="wshift__sub">Split estate · vendor-controlled boxes · fragile ownership</p>
+                <p className="wshift__sub">Split estate · vendor boxes · fragile ownership across many sites</p>
               </div>
               <div className="wshift__arrow" aria-hidden="true" />
               <div className="wshift__side wshift__side--after">
                 <p className="wshift__label">After</p>
                 <p className="wshift__big">CVH Azure</p>
-                <p className="wshift__sub">One estate · same public URLs · CVH holds the stack</p>
+                <p className="wshift__sub">One estate · same public URLs · CVH holds every property</p>
               </div>
             </figure>
           </div>
@@ -118,7 +155,7 @@ function Work() {
 
         <section className="work-sec" id="approach" aria-labelledby="approach-title">
           <div className="wrap">
-            <Band m={1200} label="Midnight" note="How we worked." />
+            <Band m={1400} label="Abyss" note="How we worked." />
             <h2 id="approach-title" className="reveal">
               What we did
             </h2>
@@ -135,7 +172,8 @@ function Work() {
             </ol>
             <p className="work-aside reveal">
               Product rebuilds (Umbraco upgrades, Moodle, a new Virtual Hospice) are separate streams. This engagement
-              was the hosting move—so the organisation could keep serving people while those rebuilds continue.
+              was the hosting move—so the organisation could keep serving people across the whole estate while those
+              rebuilds continue.
             </p>
           </div>
         </section>
@@ -181,8 +219,8 @@ function Work() {
               Need a stack you actually own?
             </h2>
             <p className="reveal">
-              We partner with nonprofits, healthcare, and social good. If your sites are stuck on a vendor host—or you
-              need a careful move to cloud you control—tell us what you are carrying.
+              We partner with nonprofits, healthcare, and social good. If your sites are stuck across vendor
+              hosts—or you need a careful move of a whole estate to cloud you control—tell us what you are carrying.
             </p>
             <div className="hero__actions reveal">
               <a className="btn btn--glow" href="/#contact">
