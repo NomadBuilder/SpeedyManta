@@ -3,22 +3,35 @@ import './work.css'
 import { Band, OceanLayers, useDescent, useReveal } from './ocean'
 import { SiteFooter } from './SiteFooter'
 import { SiteNav } from './SiteNav'
-import {
-  CutoverTimeline,
-  HostingBeforeAfter,
-  OutageSequence,
-  StackMap,
-  StreamsSplit,
-} from './WorkDiagrams'
 
-const apps = [
-  { name: 'cvh-healingquilt', sites: 'healingquilt.ca · Saluting Service EN/FR', stack: 'React + .NET API · SQL + blobs' },
-  { name: 'cvh-umbraco8', sites: 'About Grief · LeDeuil · Shaped by Service · 2SLGBTQ+ · MAiD', stack: 'Umbraco 8.18 · .NET Framework / IIS' },
-  { name: 'cvh-aap', sites: 'aap.virtualhospice.ca (+ legacy hostname)', stack: '.NET 6 · shared login with Umbraco' },
-  { name: 'cvh-virtualhospice', sites: 'virtualhospice.ca · portailpalliatif.ca', stack: 'Classic ASP.NET · channel-file publish' },
-  { name: 'cvh-vh-cms', sites: 'cms.virtualhospice.ca', stack: 'Visual WebGui · Edge IE mode' },
-  { name: 'cvh-lmc-u7', sites: 'livingmyculture.ca', stack: 'Umbraco 7 lift (U17 = later stream)' },
-  { name: 'cvh-caringtogether', sites: 'caringtogether.life · soignonsensemble.ca', stack: 'Umbraco 8.11 · /fr on same app' },
+const did = [
+  {
+    title: 'Lift first',
+    copy: 'Stood up the sites on CVH’s own Azure—tested and parity-checked—while public traffic still hit the old hosts.',
+  },
+  {
+    title: 'Flip DNS, keep URLs',
+    copy: 'Moved domains when ready. Families and clinicians kept the same bookmarks; ownership moved underneath.',
+  },
+  {
+    title: 'Stay for ops',
+    copy: 'Request board, mailbox, and the messy legacy details that only show up after cutover—not a drop-and-run migrate.',
+  },
+]
+
+const outcomes = [
+  {
+    title: 'One Azure estate',
+    copy: 'Virtual Hospice, Portail, Living My Culture, Caring Together, quilts, content CMS, and Ask a Professional now run under CVH control.',
+  },
+  {
+    title: 'Same public addresses',
+    copy: 'No rebrand of the URLs. The front door stayed familiar while the infrastructure changed.',
+  },
+  {
+    title: 'Ready when the old host failed',
+    copy: 'When Virtual Hospice hung on the previous host in October, the Azure copy was already healthy—so cutover was a switch, not an invention.',
+  },
 ]
 
 function Work() {
@@ -41,142 +54,112 @@ function Work() {
             </h1>
             <p className="whero__thesis reveal">Owned infrastructure. Same front door.</p>
             <p className="whero__lede reveal">
-              Speedy Manta moved a bilingual multi-site estate off two prior hosts onto CVH’s Azure subscription—App
-              Service, SQL, DNS under CVH control—without renaming the public domains.
+              Speedy Manta moved a bilingual palliative and grief web estate off two prior hosts onto Azure that CVH
+              owns—then stayed to keep it running.
             </p>
             <dl className="whero__meta reveal">
               <div>
-                <dt>Client</dt>
-                <dd>Canadian Virtual Hospice</dd>
+                <dt>Industry</dt>
+                <dd>Healthcare · nonprofit</dd>
               </div>
               <div>
-                <dt>Scope</dt>
-                <dd>Azure lift + cutover + ops</dd>
+                <dt>Services</dt>
+                <dd>Infrastructure · web · ops</dd>
               </div>
               <div>
                 <dt>Region</dt>
-                <dd>Canada East</dd>
+                <dd>Canada</dd>
               </div>
             </dl>
           </div>
         </section>
 
-        <section className="work-sec" id="map" aria-labelledby="map-title">
-          <div className="wrap">
-            <Band m={80} label="Sunlight" note="The shape of the problem." />
-            <h2 id="map-title" className="reveal">
-              Two hosts → one Azure estate
+        <section className="work-sec" id="challenge" aria-labelledby="challenge-title">
+          <div className="wrap work-narrow">
+            <Band m={80} label="Sunlight" note="The situation." />
+            <h2 id="challenge-title" className="reveal">
+              The challenge
             </h2>
-            <HostingBeforeAfter />
-          </div>
-        </section>
-
-        <section className="work-sec" id="timeline" aria-labelledby="timeline-title">
-          <div className="wrap">
-            <Band m={400} label="Twilight" note="Lift before flip." />
-            <h2 id="timeline-title" className="reveal">
-              Cutover timeline
-            </h2>
-            <CutoverTimeline />
-          </div>
-        </section>
-
-        <section className="work-sec work-sec--accent" id="moment" aria-labelledby="moment-title">
-          <div className="wrap">
-            <Band m={900} label="Still descending" note="Why warm spare mattered." />
-            <h2 id="moment-title" className="reveal">
-              4 October 2026
-            </h2>
-            <p className="work-lede reveal">
-              Prior-host Virtual Hospice and Portail stopped returning HTTP. The Azure copy was already up. DNS had not
-              pointed at it yet—so the outage became the cutover plan, not a rebuild under fire.
-            </p>
-            <OutageSequence />
-          </div>
-        </section>
-
-        <section className="work-sec" id="stack" aria-labelledby="stack-title">
-          <div className="wrap">
-            <Band m={1500} label="Midnight" note="What runs where." />
-            <h2 id="stack-title" className="reveal">
-              Target stack
-            </h2>
-            <StackMap />
-          </div>
-        </section>
-
-        <section className="work-sec" id="apps" aria-labelledby="apps-title">
-          <div className="wrap">
-            <Band m={2200} label="Midnight" note="App Service inventory." />
-            <h2 id="apps-title" className="reveal">
-              Apps Speedy Manta put on the wire
-            </h2>
-            <div className="wapps reveal" role="table" aria-label="Migrated and related apps">
-              <div className="wapps__head" role="row">
-                <span role="columnheader">App</span>
-                <span role="columnheader">Public surface</span>
-                <span role="columnheader">Stack</span>
-              </div>
-              {apps.map((a) => (
-                <div className="wapps__row" role="row" key={a.name}>
-                  <span role="cell" className="wapps__name">
-                    {a.name}
-                  </span>
-                  <span role="cell">{a.sites}</span>
-                  <span role="cell" className="wapps__stack">
-                    {a.stack}
-                  </span>
-                </div>
-              ))}
+            <div className="work-prose reveal">
+              <p>
+                Canadian Virtual Hospice serves patients, families, and clinicians across a network of bilingual
+                sites—Virtual Hospice, Living My Culture, Caring Together, quilts, Ask a Professional, and more.
+              </p>
+              <p>
+                That estate lived across two previous hosting arrangements. Ownership was fuzzy, DNS sat with
+                middlemen, and a serious outage on the old Virtual Hospice made the risk impossible to ignore: the
+                mission could not go dark while someone else held the keys.
+              </p>
             </div>
-            <p className="work-footnote reveal">
-              Already on CVH Azure before this move: Living Out Loud, Care Hub, Learning Hub, Tag Editor. Left alone on
-              purpose: YouthGrief (WordPress).
+          </div>
+        </section>
+
+        <section className="work-sec" id="shift" aria-labelledby="shift-title">
+          <div className="wrap">
+            <Band m={500} label="Twilight" note="The shift." />
+            <h2 id="shift-title" className="reveal">
+              From vendor hosts to CVH Azure
+            </h2>
+            <figure className="wshift reveal" aria-label="Before two prior hosts, after CVH Azure">
+              <div className="wshift__side">
+                <p className="wshift__label">Before</p>
+                <p className="wshift__big">Two prior hosts</p>
+                <p className="wshift__sub">Split estate · vendor-controlled boxes · fragile ownership</p>
+              </div>
+              <div className="wshift__arrow" aria-hidden="true" />
+              <div className="wshift__side wshift__side--after">
+                <p className="wshift__label">After</p>
+                <p className="wshift__big">CVH Azure</p>
+                <p className="wshift__sub">One estate · same public URLs · CVH holds the stack</p>
+              </div>
+            </figure>
+          </div>
+        </section>
+
+        <section className="work-sec" id="approach" aria-labelledby="approach-title">
+          <div className="wrap">
+            <Band m={1200} label="Midnight" note="How we worked." />
+            <h2 id="approach-title" className="reveal">
+              What we did
+            </h2>
+            <ol className="wdid">
+              {did.map((item, i) => (
+                <li className="reveal" key={item.title} style={{ transitionDelay: `${i * 60}ms` }}>
+                  <span className="wdid__n">{String(i + 1).padStart(2, '0')}</span>
+                  <div>
+                    <h3>{item.title}</h3>
+                    <p>{item.copy}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <p className="work-aside reveal">
+              Product rebuilds (Umbraco upgrades, Moodle, a new Virtual Hospice) are separate streams. This engagement
+              was the hosting move—so the organisation could keep serving people while those rebuilds continue.
             </p>
           </div>
         </section>
 
-        <section className="work-sec" id="streams" aria-labelledby="streams-title">
+        <section className="work-sec work-sec--accent" id="results" aria-labelledby="results-title">
           <div className="wrap">
-            <Band m={3200} label="Still descending" note="Do not confuse the streams." />
-            <h2 id="streams-title" className="reveal">
-              Migration ≠ rebuild
+            <Band m={2800} label="Still descending" note="What changed." />
+            <h2 id="results-title" className="reveal">
+              The result
             </h2>
-            <StreamsSplit />
-          </div>
-        </section>
-
-        <section className="work-sec" id="ops" aria-labelledby="ops-title">
-          <div className="wrap">
-            <Band m={4000} label="The abyss begins" note="After cutover." />
-            <h2 id="ops-title" className="reveal">
-              What stayed after the flip
-            </h2>
-            <ul className="work-results">
-              <li className="reveal">
-                <h3>Source and requests</h3>
-                <p>
-                  Private GitHub under NomadBuilder, day-to-day board on cvh-work, Speedy Manta on{' '}
-                  <span className="work-mono">requests@speedymanta.com</span>.
-                </p>
-              </li>
-              <li className="reveal" style={{ transitionDelay: '60ms' }}>
-                <h3>Legacy realities we documented</h3>
-                <p>
-                  Classic VH publishes a BinaryFormatter channel file (restart to pick up edits). CMS needed IE-mode
-                  fixes on Azure. Umbraco media sync after the Aug cutover. Hostname exit toward{' '}
-                  <span className="work-mono">content.virtualhospice.ca</span> /{' '}
-                  <span className="work-mono">aap.virtualhospice.ca</span>.
-                </p>
-              </li>
-              <li className="reveal" style={{ transitionDelay: '120ms' }}>
-                <h3>Still open (not claimed done)</h3>
-                <p>
-                  Prior hosts fully decommissioned, staff UAT checkbox, production Moodle MySQL 8, Umbraco 17
-                  replacements for LMC / LOL / new Virtual Hospice.
-                </p>
-              </li>
+            <ul className="wresults">
+              {outcomes.map((o, i) => (
+                <li className="reveal" key={o.title} style={{ transitionDelay: `${i * 60}ms` }}>
+                  <h3>{o.title}</h3>
+                  <p>{o.copy}</p>
+                </li>
+              ))}
             </ul>
+            <p className="work-live reveal">
+              See it live:{' '}
+              <a className="link" href="https://www.virtualhospice.ca/" target="_blank" rel="noreferrer">
+                virtualhospice.ca ↗
+              </a>
+            </p>
           </div>
         </section>
 
@@ -186,8 +169,8 @@ function Work() {
               Need a stack you actually own?
             </h2>
             <p className="reveal">
-              Nonprofits, healthcare, social good—if your sites are stuck on a vendor host, or you need a careful move
-              to cloud you control, tell us what you are carrying.
+              We partner with nonprofits, healthcare, and social good. If your sites are stuck on a vendor host—or you
+              need a careful move to cloud you control—tell us what you are carrying.
             </p>
             <div className="hero__actions reveal">
               <a className="btn btn--glow" href="/#contact">
