@@ -76,14 +76,10 @@
   margin: 0 0 1.25rem;
 }
 
-.work-narrow {
-  max-width: calc(42rem + 2 * var(--gutter));
-}
-
 .work-prose {
   display: grid;
-  gap: 1rem;
-  max-width: 38rem;
+  gap: 1.15rem;
+  max-width: 40rem;
 }
 
 .work-prose p {
