@@ -245,36 +245,6 @@ function App() {
           </div>
         </section>
 
-        <section className="work" id="work" aria-labelledby="work-title">
-          <div className="wrap">
-            <Band m={1800} label="Midnight zone" note="Proof in the water." />
-            <div className="head reveal">
-              <h2 id="work-title">Work that holds up.</h2>
-            </div>
-            <a className="case reveal" href="/work/">
-              <div className="case__visual" aria-hidden="true">
-                <span className="ring" />
-                <span className="ring ring--b" />
-                <span className="ring ring--c" />
-                <p className="case__name">CVH</p>
-              </div>
-              <div className="case__body">
-                <ul className="tags">
-                  <li>Infrastructure</li>
-                  <li>Azure</li>
-                  <li>Healthcare</li>
-                </ul>
-                <h3>Canadian Virtual Hospice</h3>
-                <p>
-                  A multi-site palliative and grief ecosystem moved onto CVH’s own Azure—same public URLs, clearer
-                  ownership, ongoing ops.
-                </p>
-                <span className="link">Read the case study &rarr;</span>
-              </div>
-            </a>
-          </div>
-        </section>
-
         <Dive
           variant="deep"
           base="/photos/dive-deep"

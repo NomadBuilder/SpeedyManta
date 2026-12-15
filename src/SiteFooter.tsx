@@ -19,7 +19,6 @@ export function SiteFooter({ homeHref = '/' }: FooterProps) {
         <div className="foot__meta">
           <a href={services}>Services</a>
           <a href="/process/">Process</a>
-          <a href="/work/">Work</a>
           <a href="/learn/">Why us</a>
           <a href="/nonprofits/">Mission-led</a>
           <a href={faq}>FAQ</a>
