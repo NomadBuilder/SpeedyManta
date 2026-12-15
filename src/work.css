@@ -2,6 +2,20 @@
   isolation: isolate;
 }
 
+/* Quieter depth chrome on the case study */
+.site--work .band__note:empty {
+  display: none;
+}
+
+.site--work .band {
+  margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+  padding-bottom: 0.85rem;
+}
+
+.site--work .band__m {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
 .whero {
   padding: clamp(7.5rem, 14vw, 10.5rem) 0 clamp(2.5rem, 5vw, 3.75rem);
 }
@@ -29,7 +43,7 @@
 
 .whero__lede {
   margin: 0 0 2rem;
-  max-width: 34rem;
+  max-width: 36rem;
   font-size: clamp(1.05rem, 2vw, 1.18rem);
   line-height: 1.55;
   color: rgba(233, 248, 250, 0.88);
@@ -89,24 +103,59 @@
   color: rgba(233, 248, 250, 0.88);
 }
 
-/* Keys — punchy overview */
+/* Ownership before → after */
 
-.wkeys {
-  list-style: none;
+.wshift {
   margin: 0;
-  padding: 0;
-  max-width: 42rem;
-  border-top: 1px solid var(--line-dark);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: clamp(0.85rem, 2vw, 1.5rem);
+  align-items: stretch;
+  max-width: 48rem;
 }
 
-.wkeys li {
+.wshift__side {
+  padding: clamp(1.35rem, 3vw, 2rem);
+  border: 1px solid var(--line-dark);
+  border-radius: 6px;
+  background: rgba(2, 9, 15, 0.4);
+}
+
+.wshift__side--after {
+  border-color: rgba(243, 236, 221, 0.3);
+}
+
+.wshift__label {
+  margin: 0 0 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  color: var(--glow);
+}
+
+.wshift__big {
+  margin: 0 0 0.55rem;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 750;
+  font-variation-settings: 'wdth' 90;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.wshift__sub {
   margin: 0;
-  padding: 1.15rem 0;
-  border-bottom: 1px solid var(--line-dark);
-  font-size: clamp(1.15rem, 2.4vw, 1.4rem);
-  font-weight: 600;
-  letter-spacing: -0.025em;
-  line-height: 1.35;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: var(--foam-dim);
+}
+
+.wshift__arrow {
+  align-self: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-right: 2px solid var(--glow);
+  border-bottom: 2px solid var(--glow);
+  transform: rotate(-45deg);
 }
 
 .wshot {
@@ -213,6 +262,15 @@
 @media (max-width: 720px) {
   .whero__meta {
     grid-template-columns: 1fr;
+  }
+
+  .wshift {
+    grid-template-columns: 1fr;
+  }
+
+  .wshift__arrow {
+    justify-self: center;
+    transform: rotate(45deg);
   }
 
   .wdid li {
