@@ -4,59 +4,54 @@ import { OceanLayers, useDescent, useReveal } from './ocean'
 import { SiteFooter } from './SiteFooter'
 import { SiteNav } from './SiteNav'
 
-const constraints = [
-  'Bilingual public network',
-  'No public URL changes',
-  'Multi-vendor, multi-environment estate',
-  'Mission-critical uptime',
-]
+const constraints = ['Bilingual', 'Same public URLs', 'Multi-vendor estate', 'Always-on mission']
 
 const mosaic = [
   {
-    title: 'Public hospice sites',
-    copy: 'English and French front doors families and clinicians already use.',
+    title: 'Public sites',
+    copy: 'English and French front doors people already know.',
   },
   {
-    title: 'Grief & culture programmes',
-    copy: 'Programme properties woven into the same network—not side projects on the side.',
+    title: 'Programmes',
+    copy: 'Grief, culture, and care properties in the same network.',
   },
   {
     title: 'Clinical tools',
-    copy: 'Ask-a-professional and related platforms staff rely on day to day.',
+    copy: 'Platforms staff use when families need answers.',
   },
   {
     title: 'Editors & ops',
-    copy: 'Content systems and the operational layer underneath the public face.',
+    copy: 'The systems underneath the public face.',
   },
 ]
 
 const approach = [
   {
-    title: 'Treat it as one system',
-    copy: 'Map every property, dependency, and domain into a single move—so nothing important is left stranded on a prior host.',
+    title: 'See the whole network',
+    copy: 'Every property and domain treated as one move—nothing left stranded on a prior host.',
   },
   {
-    title: 'Keep the front door familiar',
-    copy: 'Stand the estate up on cloud CVH controls, prove parity, then cut over. Bookmarks and bilingual URLs stay put.',
+    title: 'Change the stack, not the address',
+    copy: 'New cloud under CVH control. Same bookmarks. Same bilingual URLs.',
   },
   {
-    title: 'Stay as the ops partner',
-    copy: 'Infrastructure and ongoing support from one studio—so the network is not handed between vendors after go-live.',
+    title: 'Stay after the flip',
+    copy: 'Infrastructure and support from one studio—not a handoff to the next vendor.',
   },
 ]
 
 const outcomes = [
   {
-    title: 'Cloud they own',
-    copy: 'The palliative and grief web network runs on Azure under CVH control—built for the long term.',
+    title: 'Their cloud',
+    copy: 'The network runs on Azure CVH owns—ready for the long haul.',
   },
   {
-    title: 'A familiar public face',
-    copy: 'Same domains people already trusted. The infrastructure changed; the front door did not.',
+    title: 'Same front door',
+    copy: 'Visitors keep the domains they trust. Ownership moved underneath.',
   },
   {
-    title: 'One studio for the stack',
-    copy: 'Hosting, web, and support in one place—for a mission that cannot afford a fractured vendor trail.',
+    title: 'One studio',
+    copy: 'Hosting, web, and ops together—built for a mission that cannot fragment.',
   },
 ]
 
@@ -75,45 +70,43 @@ function Work() {
       <main id="main">
         <section className="whero" id="top" aria-labelledby="whero-title">
           <div className="wrap">
+            <p className="whero__mark reveal">Canadian Virtual Hospice</p>
             <h1 id="whero-title" className="reveal">
-              Canadian Virtual Hospice
+              They own the stack that serves their mission.
             </h1>
-            <p className="whero__thesis reveal">They own the stack that serves their mission.</p>
             <p className="whero__lede reveal">
-              Speedy Manta consolidated their bilingual healthcare web estate onto cloud they control—same public
-              URLs, clear ownership, a partner who stays.
+              Speedy Manta brought their bilingual healthcare web estate onto cloud they control—clear ownership,
+              familiar URLs, a partner who stays.
             </p>
-            <dl className="whero__meta reveal">
-              <div>
-                <dt>Industry</dt>
-                <dd>Healthcare · nonprofit</dd>
-              </div>
-              <div>
-                <dt>Services</dt>
-                <dd>Infrastructure · ops</dd>
-              </div>
-              <div>
-                <dt>Outcome</dt>
-                <dd>Owned cloud estate</dd>
-              </div>
-            </dl>
+            <ul className="whero__meta reveal">
+              <li>
+                <span>Healthcare</span>
+                <span aria-hidden="true">·</span>
+                <span>Nonprofit</span>
+              </li>
+              <li>
+                <span>Infrastructure</span>
+                <span aria-hidden="true">·</span>
+                <span>Ops</span>
+              </li>
+              <li>
+                <span>Owned cloud estate</span>
+              </li>
+            </ul>
           </div>
         </section>
 
         <section className="work-sec" id="challenge" aria-labelledby="challenge-title">
           <div className="wrap">
             <h2 id="challenge-title" className="reveal">
-              The problem
+              What was stuck
             </h2>
             <div className="work-prose reveal">
               <p>
-                Canadian Virtual Hospice serves patients, families, and clinicians across a bilingual network—at
-                moments when the internet cannot simply be down.
+                A bilingual network people lean on in hard moments—spread across vendors and environments, with
+                ownership hard to see and DNS outside their hands.
               </p>
-              <p>
-                That network lived across different vendors and environments. Ownership was hard to see. DNS sat
-                outside their control. Nobody had a clean picture of what lived where, or who could change it.
-              </p>
+              <p>They needed the whole estate on cloud they own, without asking the public to learn new addresses.</p>
             </div>
             <ul className="wconstraints reveal" aria-label="Project constraints">
               {constraints.map((line) => (
@@ -128,12 +121,10 @@ function Work() {
             <h2 id="scope-title" className="reveal">
               What had to move
             </h2>
-            <p className="work-intro reveal">
-              A dozen-plus properties across the estate—not a single marketing site.
-            </p>
+            <p className="work-intro reveal">Dozen-plus properties. Not one marketing site.</p>
             <ul className="wmosaic">
               {mosaic.map((item, i) => (
-                <li className="reveal" key={item.title} style={{ transitionDelay: `${i * 50}ms` }}>
+                <li className="reveal" key={item.title} style={{ transitionDelay: `${i * 45}ms` }}>
                   <h3>{item.title}</h3>
                   <p>{item.copy}</p>
                 </li>
@@ -145,7 +136,7 @@ function Work() {
         <section className="work-sec" id="shift" aria-labelledby="shift-title">
           <div className="wrap">
             <h2 id="shift-title" className="reveal">
-              The shift
+              Where it landed
             </h2>
             <figure
               className="wshift reveal"
@@ -153,16 +144,14 @@ function Work() {
             >
               <div className="wshift__side wshift__side--before">
                 <p className="wshift__label">Before</p>
-                <p className="wshift__big">Scattered estate</p>
-                <p className="wshift__sub">
-                  Dozen-plus properties · two prior hosts · mixed environments · ownership fog
-                </p>
+                <p className="wshift__big">Scattered</p>
+                <p className="wshift__sub">Dozen-plus properties · two hosts · mixed environments</p>
               </div>
               <div className="wshift__arrow" aria-hidden="true" />
               <div className="wshift__side wshift__side--after">
                 <p className="wshift__label">After</p>
-                <p className="wshift__big">One owned network</p>
-                <p className="wshift__sub">Whole estate on CVH Azure · same public URLs · clear control</p>
+                <p className="wshift__big">One network</p>
+                <p className="wshift__sub">CVH Azure · same URLs · clear control</p>
               </div>
             </figure>
           </div>
@@ -175,7 +164,7 @@ function Work() {
             </h2>
             <ol className="wdid">
               {approach.map((item, i) => (
-                <li className="reveal" key={item.title} style={{ transitionDelay: `${i * 60}ms` }}>
+                <li className="reveal" key={item.title} style={{ transitionDelay: `${i * 55}ms` }}>
                   <span className="wdid__n">{String(i + 1).padStart(2, '0')}</span>
                   <div>
                     <h3>{item.title}</h3>
@@ -190,11 +179,11 @@ function Work() {
         <section className="work-sec work-sec--accent" id="results" aria-labelledby="results-title">
           <div className="wrap">
             <h2 id="results-title" className="reveal">
-              The result
+              What changed
             </h2>
             <ul className="wresults">
               {outcomes.map((o, i) => (
-                <li className="reveal" key={o.title} style={{ transitionDelay: `${i * 60}ms` }}>
+                <li className="reveal" key={o.title} style={{ transitionDelay: `${i * 55}ms` }}>
                   <h3>{o.title}</h3>
                   <p>{o.copy}</p>
                 </li>
@@ -211,7 +200,7 @@ function Work() {
                   decoding="async"
                 />
               </div>
-              <figcaption>The familiar public front door—unchanged for visitors.</figcaption>
+              <figcaption>Same front door for visitors.</figcaption>
             </figure>
           </div>
         </section>
@@ -219,11 +208,11 @@ function Work() {
         <section className="work-cta" aria-labelledby="work-cta-title">
           <div className="wrap">
             <h2 id="work-cta-title" className="reveal">
-              Sites stuck across vendors you don’t control?
+              Need a stack you actually own?
             </h2>
             <p className="reveal">
-              We consolidate mission-critical estates onto cloud you own—and stay as the studio that keeps them
-              running. Nonprofits, healthcare, and social good are home turf.
+              We bring mission-critical estates onto cloud you control—and stay. Nonprofits, healthcare, social
+              good.
             </p>
             <div className="hero__actions reveal">
               <a className="btn btn--glow" href="/#contact">
