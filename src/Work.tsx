@@ -106,17 +106,28 @@ function Work() {
             <h2 id="shift-title" className="reveal">
               The shift
             </h2>
-            <figure className="wshift reveal" aria-label="Before two prior hosts, after CVH Azure">
+            <p className="work-intro reveal">
+              Not a single-site flip—consolidating a whole bilingual healthcare network into one estate CVH owns.
+            </p>
+            <figure
+              className="wshift reveal"
+              aria-label="Before a scattered multi-property estate, after one owned network"
+            >
               <div className="wshift__side">
                 <p className="wshift__label">Before</p>
-                <p className="wshift__big">Two prior hosts</p>
-                <p className="wshift__sub">Dozen-plus properties · split vendors · hard to track</p>
+                <p className="wshift__big">Dozen-plus properties</p>
+                <p className="wshift__sub">
+                  Split across two prior hosts · mixed environments · ownership hard to see · DNS outside their
+                  hands
+                </p>
               </div>
               <div className="wshift__arrow" aria-hidden="true" />
               <div className="wshift__side wshift__side--after">
                 <p className="wshift__label">After</p>
-                <p className="wshift__big">CVH Azure</p>
-                <p className="wshift__sub">One estate · same public URLs · CVH holds the keys</p>
+                <p className="wshift__big">One owned network</p>
+                <p className="wshift__sub">
+                  Whole estate on CVH Azure · same public URLs · clear control · one studio accountable
+                </p>
               </div>
             </figure>
           </div>
